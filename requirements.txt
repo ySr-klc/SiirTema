@@ -1,0 +1,11 @@
+# Analiz notebook'u ve kod/ betikleri (yerel, GPU gerekmez). Python 3.13 ile sınandı.
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+scikit-learn==1.9.1
+scipy==1.18.1
+ipykernel==7.4.0
+notebook
+
+# Eğitim ve demo (Colab GPU): notebook'lar bunları kendileri kurar.
+# transformers peft accelerate bitsandbytes sentence-transformers ipywidgets

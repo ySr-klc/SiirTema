@@ -1,0 +1,1 @@
+{"imza": "{\"lora\": null, \"model\": {\"hf\": \"BILGEM-AI/Bilge-embedding-1B\", \"ozel_kod\": true, \"yontem\": \"emb\"}, \"n\": [12321, 1571, 1489], \"seed\": 42, \"test\": 17078136797510258819, \"token\": 1024, \"train\": 6220428308336852444, \"val\": 2774915430635637581, \"yol\": \"oylanmis\"}", "sirali": true, "dakika": 9.0, "gpu_gb": 2.8}

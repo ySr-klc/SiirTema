@@ -1,0 +1,1569 @@
+﻿no,siir_id,ana,ikinci,kor
+S0001,S17569,Yaşam & Felsefe,Hüzün & Ayrılık,False
+S0002,S08943,Hüzün & Ayrılık,Aşk & Romantizm,False
+S0003,S08319,Toplum & Sitem,Doğa,False
+S0004,S08922,Aşk & Romantizm,Hüzün & Ayrılık,False
+S0005,S08936,İnanç & Maneviyat,Yaşam & Felsefe,False
+S0006,S16888,Aşk & Romantizm,Şehir & Mekân,False
+S0007,S16412,Aşk & Romantizm,,False
+S0008,S08896,Hüzün & Ayrılık,Aşk & Romantizm,False
+S0009,S17571,Şehir & Mekân,,False
+S0010,S08526,Aşk & Romantizm,,False
+S0011,S00831,Yaşam & Felsefe,Aile & Çocuk,True
+S0012,S07785,Yaşam & Felsefe,,True
+S0013,S00825,Yaşam & Felsefe,,True
+S0014,S15480,Toplum & Sitem,,True
+S0015,S08866,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0016,S08465,Aşk & Romantizm,,True
+S0017,S09494,Yaşam & Felsefe,,True
+S0018,S02331,Yaşam & Felsefe,Toplum & Sitem,True
+S0019,S17481,Hüzün & Ayrılık,,True
+S0020,S02338,Vatan & Tarih,,True
+S0021,S00796,Toplum & Sitem,,True
+S0022,S08933,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0023,S15547,İnanç & Maneviyat,,True
+S0024,S00795,Aşk & Romantizm,,True
+S0025,S00891,Doğa,Yaşam & Felsefe,True
+S0026,S01721,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0027,S08883,Hüzün & Ayrılık,,True
+S0028,S17568,Doğa,Aşk & Romantizm,True
+S0029,S08454,Aşk & Romantizm,,True
+S0030,S08441,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0031,S08942,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0032,S09580,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0033,S08715,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0034,S09564,İnanç & Maneviyat,,True
+S0035,S15531,İnanç & Maneviyat,,True
+S0036,S00909,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0037,S09496,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0038,S05655,Toplum & Sitem,,True
+S0039,S10186,İnanç & Maneviyat,,True
+S0040,S01757,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0041,S08886,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0042,S08681,Aşk & Romantizm,,True
+S0043,S13842,Hüzün & Ayrılık,,True
+S0044,S17966,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0045,S10918,Aşk & Romantizm,,False
+S0046,S08732,Aşk & Romantizm,,True
+S0047,S02238,Vatan & Tarih,,True
+S0048,S02272,Vatan & Tarih,,True
+S0049,S13646,Yaşam & Felsefe,,True
+S0050,S12775,Toplum & Sitem,,False
+S0051,S00788,Doğa,,True
+S0052,S00866,Hüzün & Ayrılık,Toplum & Sitem,True
+S0053,S05697,Vatan & Tarih,Toplum & Sitem,True
+S0054,S17485,Hüzün & Ayrılık,,False
+S0055,S08704,Aşk & Romantizm,,True
+S0056,S08758,Aşk & Romantizm,,True
+S0057,S09979,Aşk & Romantizm,Aile & Çocuk,True
+S0058,S08772,Aşk & Romantizm,,True
+S0059,S06680,Vatan & Tarih,,True
+S0060,S09534,İnanç & Maneviyat,Aşk & Romantizm,True
+S0061,S05669,Yaşam & Felsefe,Toplum & Sitem,True
+S0062,S09560,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0063,S17482,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0064,S08727,Hüzün & Ayrılık,,True
+S0065,S09581,Toplum & Sitem,İnanç & Maneviyat,True
+S0066,S08664,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0067,S08487,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0068,S17965,Yaşam & Felsefe,Toplum & Sitem,True
+S0069,S10197,İnanç & Maneviyat,,True
+S0070,S00939,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0071,S17970,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0072,S05680,Toplum & Sitem,,True
+S0073,S09522,Aşk & Romantizm,,True
+S0074,S00903,Aşk & Romantizm,,True
+S0075,S00815,Yaşam & Felsefe,,True
+S0076,S02455,Şehir & Mekân,,True
+S0077,S08574,Aşk & Romantizm,,True
+S0078,S08804,Aşk & Romantizm,,True
+S0079,S15522,Toplum & Sitem,,True
+S0080,S06689,Toplum & Sitem,,True
+S0081,S02286,İnanç & Maneviyat,,True
+S0082,S10624,Doğa,,True
+S0083,S16452,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0084,S08543,Hüzün & Ayrılık,,True
+S0085,S13650,Hüzün & Ayrılık,Şehir & Mekân,True
+S0086,S09603,Yaşam & Felsefe,Toplum & Sitem,False
+S0087,S02433,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0088,S16899,Hüzün & Ayrılık,,True
+S0089,S10812,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0090,S08535,Aşk & Romantizm,,True
+S0091,S08833,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0092,S05654,Hüzün & Ayrılık,Toplum & Sitem,False
+S0093,S01718,Toplum & Sitem,Hüzün & Ayrılık,True
+S0094,S09547,Yaşam & Felsefe,,True
+S0095,S08660,Hüzün & Ayrılık,,True
+S0096,S00817,Doğa,Yaşam & Felsefe,True
+S0097,S00836,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0098,S00892,Hüzün & Ayrılık,,True
+S0099,S17480,Aşk & Romantizm,,True
+S0100,S00842,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0101,S16895,Aşk & Romantizm,Yaşam & Felsefe,True
+S0102,S02464,Aşk & Romantizm,,True
+S0103,S05699,Vatan & Tarih,,True
+S0104,S08634,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0105,S08946,Aşk & Romantizm,Doğa,True
+S0106,S09523,Yaşam & Felsefe,,True
+S0107,S01736,Aşk & Romantizm,Hüzün & Ayrılık,False
+S0108,S15369,Aşk & Romantizm,,True
+S0109,S08737,Hüzün & Ayrılık,,True
+S0110,S02434,Vatan & Tarih,Hüzün & Ayrılık,True
+S0111,S13643,Doğa,Yaşam & Felsefe,True
+S0112,S01758,Toplum & Sitem,Şehir & Mekân,True
+S0113,S08768,Aşk & Romantizm,,True
+S0114,S08558,Aşk & Romantizm,,True
+S0115,S08908,Aşk & Romantizm,,True
+S0116,S08549,Aşk & Romantizm,,True
+S0117,S13675,Aşk & Romantizm,,True
+S0118,S08320,Aşk & Romantizm,Yaşam & Felsefe,True
+S0119,S08559,Aşk & Romantizm,,False
+S0120,S09487,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0121,S08803,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0122,S08588,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0123,S10189,İnanç & Maneviyat,,True
+S0124,S09972,Hüzün & Ayrılık,,True
+S0125,S17567,Aşk & Romantizm,,True
+S0126,S02362,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0127,S09971,Hüzün & Ayrılık,,True
+S0128,S08452,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0129,S00833,Toplum & Sitem,,True
+S0130,S10912,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0131,S08667,Aşk & Romantizm,,True
+S0132,S08849,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0133,S07788,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0134,S08949,Aşk & Romantizm,,True
+S0135,S08923,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0136,S09571,Hüzün & Ayrılık,,True
+S0137,S10617,Aşk & Romantizm,Doğa,True
+S0138,S01762,Toplum & Sitem,,True
+S0139,S13855,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0140,S02337,Hüzün & Ayrılık,,True
+S0141,S08494,Hüzün & Ayrılık,,True
+S0142,S15533,Toplum & Sitem,İnanç & Maneviyat,True
+S0143,S07786,Toplum & Sitem,Hüzün & Ayrılık,True
+S0144,S10911,Yaşam & Felsefe,Doğa,False
+S0145,S08947,Aşk & Romantizm,Doğa,True
+S0146,S08570,Doğa,Hüzün & Ayrılık,True
+S0147,S08488,Aşk & Romantizm,,True
+S0148,S08779,Aşk & Romantizm,,True
+S0149,S08684,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0150,S08603,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0151,S01737,Aile & Çocuk,Toplum & Sitem,True
+S0152,S07773,Toplum & Sitem,Vatan & Tarih,True
+S0153,S08784,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0154,S02441,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0155,S15516,İnanç & Maneviyat,,True
+S0156,S08497,Aşk & Romantizm,,True
+S0157,S08527,Aşk & Romantizm,,True
+S0158,S00933,Yaşam & Felsefe,,True
+S0159,S17971,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0160,S05679,Toplum & Sitem,Vatan & Tarih,True
+S0161,S08477,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0162,S00810,Aile & Çocuk,Yaşam & Felsefe,False
+S0163,S06677,Hüzün & Ayrılık,,True
+S0164,S15510,İnanç & Maneviyat,,True
+S0165,S08766,Aşk & Romantizm,,True
+S0166,S08741,Hüzün & Ayrılık,,True
+S0167,S08953,Doğa,Şehir & Mekân,True
+S0168,S08861,Hüzün & Ayrılık,Aşk & Romantizm,False
+S0169,S08456,Aşk & Romantizm,,True
+S0170,S09499,Aşk & Romantizm,,True
+S0171,S00882,Toplum & Sitem,Hüzün & Ayrılık,True
+S0172,S05663,Vatan & Tarih,Toplum & Sitem,False
+S0173,S02333,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0174,S08798,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0175,S08624,Aşk & Romantizm,,True
+S0176,S08430,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0177,S05677,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0178,S10629,Yaşam & Felsefe,Doğa,True
+S0179,S00844,Toplum & Sitem,,True
+S0180,S10887,Aşk & Romantizm,Doğa,True
+S0181,S16425,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0182,S08653,Aşk & Romantizm,,True
+S0183,S08610,İnanç & Maneviyat,,True
+S0184,S08412,Aşk & Romantizm,,True
+S0185,S18498,İnanç & Maneviyat,,True
+S0186,S00780,Aşk & Romantizm,Doğa,True
+S0187,S08573,Hüzün & Ayrılık,Doğa,True
+S0188,S07767,Yaşam & Felsefe,Aşk & Romantizm,True
+S0189,S16892,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0190,S15527,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0191,S10201,İnanç & Maneviyat,Toplum & Sitem,True
+S0192,S02265,Vatan & Tarih,Hüzün & Ayrılık,True
+S0193,S08550,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0194,S10811,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0195,S08740,Aşk & Romantizm,Doğa,True
+S0196,S08536,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0197,S02271,İnanç & Maneviyat,Hüzün & Ayrılık,True
+S0198,S07783,Yaşam & Felsefe,Toplum & Sitem,True
+S0199,S14362,Aşk & Romantizm,Doğa,True
+S0200,S10905,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0201,S08957,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0202,S08815,Aşk & Romantizm,,True
+S0203,S08925,Aşk & Romantizm,,True
+S0204,S16858,Aşk & Romantizm,,True
+S0205,S08513,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0206,S08493,Aşk & Romantizm,,True
+S0207,S02305,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0208,S00822,Hüzün & Ayrılık,,True
+S0209,S00839,Yaşam & Felsefe,,True
+S0210,S08642,Yaşam & Felsefe,,True
+S0211,S07779,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0212,S07777,Aşk & Romantizm,,True
+S0213,S16460,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0214,S00809,Aşk & Romantizm,,True
+S0215,S08449,Doğa,Hüzün & Ayrılık,True
+S0216,S07761,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0217,S08900,Hüzün & Ayrılık,Doğa,True
+S0218,S17974,Toplum & Sitem,,True
+S0219,S00868,Toplum & Sitem,Hüzün & Ayrılık,True
+S0220,S16444,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0221,S08571,Aşk & Romantizm,,True
+S0222,S00874,Toplum & Sitem,,True
+S0223,S12774,Doğa,Hüzün & Ayrılık,True
+S0224,S09591,Hüzün & Ayrılık,Aile & Çocuk,True
+S0225,S08819,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0226,S14628,Doğa,Yaşam & Felsefe,True
+S0227,S08556,Aşk & Romantizm,,True
+S0228,S09520,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0229,S00942,Yaşam & Felsefe,,True
+S0230,S08734,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0231,S15368,Yaşam & Felsefe,Toplum & Sitem,False
+S0232,S00896,Doğa,Toplum & Sitem,True
+S0233,S05692,Toplum & Sitem,,True
+S0234,S05678,Toplum & Sitem,,True
+S0235,S09974,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0236,S08701,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0237,S10886,Yaşam & Felsefe,,True
+S0238,S13844,Yaşam & Felsefe,Doğa,False
+S0239,S08762,Aşk & Romantizm,,True
+S0240,S08445,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0241,S02279,Toplum & Sitem,,True
+S0242,S12771,Vatan & Tarih,,True
+S0243,S08620,Aşk & Romantizm,,True
+S0244,S08472,Aşk & Romantizm,,True
+S0245,S08939,Aşk & Romantizm,Doğa,True
+S0246,S08421,İnanç & Maneviyat,Toplum & Sitem,True
+S0247,S02311,İnanç & Maneviyat,Doğa,True
+S0248,S07770,Yaşam & Felsefe,Toplum & Sitem,True
+S0249,S10927,Hüzün & Ayrılık,,True
+S0250,S08794,Aşk & Romantizm,,True
+S0251,S05667,Toplum & Sitem,Hüzün & Ayrılık,False
+S0252,S15495,Aşk & Romantizm,İnanç & Maneviyat,True
+S0253,S00798,Yaşam & Felsefe,Toplum & Sitem,True
+S0254,S08680,Aşk & Romantizm,,True
+S0255,S08486,Vatan & Tarih,,True
+S0256,S08818,Aşk & Romantizm,Doğa,True
+S0257,S02444,Aşk & Romantizm,,True
+S0258,S14363,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0259,S08637,Aşk & Romantizm,,True
+S0260,S06687,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0261,S15376,Toplum & Sitem,Aşk & Romantizm,True
+S0262,S08918,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0263,S02255,Toplum & Sitem,Vatan & Tarih,True
+S0264,S15479,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0265,S11689,Yaşam & Felsefe,Doğa,True
+S0266,S00934,Yaşam & Felsefe,,True
+S0267,S09607,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0268,S08453,Aşk & Romantizm,,True
+S0269,S09597,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0270,S08473,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0271,S16318,Toplum & Sitem,Hüzün & Ayrılık,True
+S0272,S01748,Toplum & Sitem,Aşk & Romantizm,True
+S0273,S08491,Aşk & Romantizm,,True
+S0274,S00829,Yaşam & Felsefe,Doğa,True
+S0275,S08705,Aşk & Romantizm,,True
+S0276,S08891,Aşk & Romantizm,,True
+S0277,S08944,Aşk & Romantizm,,True
+S0278,S17976,Aşk & Romantizm,Yaşam & Felsefe,True
+S0279,S02448,Hüzün & Ayrılık,,True
+S0280,S08789,İnanç & Maneviyat,,True
+S0281,S08589,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0282,S08834,Aşk & Romantizm,,True
+S0283,S02235,Toplum & Sitem,,True
+S0284,S10791,Yaşam & Felsefe,,True
+S0285,S15543,İnanç & Maneviyat,,True
+S0286,S16409,Yaşam & Felsefe,Aşk & Romantizm,True
+S0287,S06688,Aşk & Romantizm,,True
+S0288,S09548,İnanç & Maneviyat,Toplum & Sitem,True
+S0289,S13847,Doğa,Aşk & Romantizm,False
+S0290,S05681,Toplum & Sitem,,True
+S0291,S10183,Toplum & Sitem,,True
+S0292,S16422,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0293,S10898,Toplum & Sitem,,True
+S0294,S08777,Aşk & Romantizm,,True
+S0295,S17509,Toplum & Sitem,,True
+S0296,S08640,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0297,S09513,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0298,S10885,Aşk & Romantizm,,True
+S0299,S07404,Yaşam & Felsefe,,True
+S0300,S08767,Aşk & Romantizm,,True
+S0301,S09488,Yaşam & Felsefe,,True
+S0302,S08581,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0303,S08591,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0304,S15377,Aşk & Romantizm,,True
+S0305,S16306,Toplum & Sitem,İnanç & Maneviyat,True
+S0306,S02340,İnanç & Maneviyat,,True
+S0307,S13682,Aşk & Romantizm,Hüzün & Ayrılık,False
+S0308,S08875,Doğa,Aşk & Romantizm,True
+S0309,S13843,Hüzün & Ayrılık,Şehir & Mekân,True
+S0310,S02263,Yaşam & Felsefe,Toplum & Sitem,False
+S0311,S15521,Toplum & Sitem,Yaşam & Felsefe,True
+S0312,S14372,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0313,S17467,İnanç & Maneviyat,Aşk & Romantizm,True
+S0314,S08885,Doğa,,True
+S0315,S09582,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0316,S01767,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0317,S09546,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0318,S08410,Aşk & Romantizm,,True
+S0319,S07772,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0320,S00824,Aşk & Romantizm,Toplum & Sitem,True
+S0321,S10176,İnanç & Maneviyat,,True
+S0322,S09590,Toplum & Sitem,İnanç & Maneviyat,True
+S0323,S08670,Doğa,Aşk & Romantizm,True
+S0324,S08753,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0325,S10940,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0326,S08742,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0327,S12777,Doğa,Hüzün & Ayrılık,True
+S0328,S09556,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0329,S08863,Aşk & Romantizm,,True
+S0330,S08575,Doğa,Aşk & Romantizm,True
+S0331,S09598,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0332,S10889,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0333,S08852,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0334,S08724,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0335,S02258,Toplum & Sitem,İnanç & Maneviyat,True
+S0336,S08485,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0337,S01755,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0338,S08682,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0339,S14633,Hüzün & Ayrılık,Şehir & Mekân,True
+S0340,S00848,Toplum & Sitem,Yaşam & Felsefe,True
+S0341,S16861,Aşk & Romantizm,Şehir & Mekân,True
+S0342,S08561,Aşk & Romantizm,Hüzün & Ayrılık,False
+S0343,S10891,Hüzün & Ayrılık,,True
+S0344,S00878,Yaşam & Felsefe,Doğa,True
+S0345,S15473,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0346,S08839,Aşk & Romantizm,,True
+S0347,S15375,Yaşam & Felsefe,Aşk & Romantizm,True
+S0348,S08326,Doğa,Hüzün & Ayrılık,True
+S0349,S15373,Toplum & Sitem,Hüzün & Ayrılık,True
+S0350,S08748,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0351,S08825,Aşk & Romantizm,,True
+S0352,S02449,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0353,S15537,İnanç & Maneviyat,,True
+S0354,S08614,Aşk & Romantizm,,True
+S0355,S08544,Aşk & Romantizm,,True
+S0356,S09526,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0357,S10622,Yaşam & Felsefe,Doğa,True
+S0358,S06686,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0359,S08717,Aşk & Romantizm,,True
+S0360,S17972,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0361,S16419,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0362,S08423,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0363,S08719,Aşk & Romantizm,,True
+S0364,S16883,Aile & Çocuk,Hüzün & Ayrılık,True
+S0365,S08510,Aşk & Romantizm,,True
+S0366,S08459,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0367,S15517,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0368,S08632,Aşk & Romantizm,İnanç & Maneviyat,True
+S0369,S08696,Aşk & Romantizm,,True
+S0370,S13683,Toplum & Sitem,Yaşam & Felsefe,True
+S0371,S08928,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0372,S16874,Yaşam & Felsefe,Aşk & Romantizm,True
+S0373,S02298,Vatan & Tarih,İnanç & Maneviyat,True
+S0374,S02461,Yaşam & Felsefe,Doğa,True
+S0375,S10195,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0376,S08427,Yaşam & Felsefe,,True
+S0377,S08567,Aşk & Romantizm,İnanç & Maneviyat,True
+S0378,S08687,Aşk & Romantizm,,True
+S0379,S08548,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0380,S08884,Yaşam & Felsefe,Toplum & Sitem,True
+S0381,S17477,Hüzün & Ayrılık,,True
+S0382,S08652,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0383,S00853,Şehir & Mekân,Yaşam & Felsefe,True
+S0384,S09600,Hüzün & Ayrılık,İnanç & Maneviyat,False
+S0385,S16879,Aile & Çocuk,Hüzün & Ayrılık,True
+S0386,S05696,Toplum & Sitem,,True
+S0387,S02323,Yaşam & Felsefe,,True
+S0388,S02358,Yaşam & Felsefe,,True
+S0389,S17968,Yaşam & Felsefe,,True
+S0390,S05687,Toplum & Sitem,,True
+S0391,S08438,Aşk & Romantizm,,True
+S0392,S16463,Doğa,Aşk & Romantizm,True
+S0393,S16311,Toplum & Sitem,İnanç & Maneviyat,False
+S0394,S08538,Aşk & Romantizm,,True
+S0395,S08440,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0396,S16304,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0397,S02240,Toplum & Sitem,İnanç & Maneviyat,True
+S0398,S00880,Toplum & Sitem,Hüzün & Ayrılık,True
+S0399,S09530,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0400,S08594,Aşk & Romantizm,,True
+S0401,S01719,Toplum & Sitem,Aile & Çocuk,True
+S0402,S08437,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0403,S17973,Yaşam & Felsefe,Aşk & Romantizm,True
+S0404,S08714,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0405,S10923,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0406,S00783,Yaşam & Felsefe,,True
+S0407,S09542,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0408,S02353,Yaşam & Felsefe,Aile & Çocuk,True
+S0409,S15532,İnanç & Maneviyat,Toplum & Sitem,True
+S0410,S08802,Aşk & Romantizm,,True
+S0411,S13851,Hüzün & Ayrılık,Aile & Çocuk,True
+S0412,S00797,Aşk & Romantizm,,True
+S0413,S17476,Aşk & Romantizm,,True
+S0414,S01769,Toplum & Sitem,Yaşam & Felsefe,True
+S0415,S08542,Aşk & Romantizm,,True
+S0416,S01773,Toplum & Sitem,Hüzün & Ayrılık,True
+S0417,S08628,Aşk & Romantizm,,True
+S0418,S08847,Aşk & Romantizm,,True
+S0419,S16859,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0420,S09584,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0421,S10179,Toplum & Sitem,Doğa,False
+S0422,S10820,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0423,S01744,Toplum & Sitem,Hüzün & Ayrılık,True
+S0424,S08621,Doğa,Hüzün & Ayrılık,True
+S0425,S05665,Toplum & Sitem,Hüzün & Ayrılık,False
+S0426,S08609,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0427,S00915,Toplum & Sitem,,True
+S0428,S08325,Yaşam & Felsefe,Aşk & Romantizm,True
+S0429,S08950,Doğa,Hüzün & Ayrılık,True
+S0430,S00850,Aşk & Romantizm,Hüzün & Ayrılık,False
+S0431,S08690,Toplum & Sitem,İnanç & Maneviyat,True
+S0432,S00814,Toplum & Sitem,,True
+S0433,S10626,Hüzün & Ayrılık,,True
+S0434,S00923,Toplum & Sitem,,True
+S0435,S17977,Hüzün & Ayrılık,Yaşam & Felsefe,False
+S0436,S10813,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0437,S15478,İnanç & Maneviyat,Toplum & Sitem,True
+S0438,S10932,Aşk & Romantizm,,False
+S0439,S08904,Aşk & Romantizm,,True
+S0440,S13840,Şehir & Mekân,Hüzün & Ayrılık,True
+S0441,S17963,Toplum & Sitem,Yaşam & Felsefe,True
+S0442,S15512,Toplum & Sitem,,True
+S0443,S01726,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0444,S09593,Aşk & Romantizm,,True
+S0445,S14361,Şehir & Mekân,Doğa,True
+S0446,S08444,Aşk & Romantizm,,True
+S0447,S08521,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0448,S09604,İnanç & Maneviyat,Aşk & Romantizm,True
+S0449,S05694,Vatan & Tarih,Toplum & Sitem,True
+S0450,S08672,Aşk & Romantizm,,True
+S0451,S07784,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0452,S10925,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0453,S11694,Doğa,Yaşam & Felsefe,True
+S0454,S05671,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0455,S16456,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0456,S08502,Doğa,Aşk & Romantizm,True
+S0457,S13845,Yaşam & Felsefe,Şehir & Mekân,False
+S0458,S08674,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0459,S15489,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0460,S15504,İnanç & Maneviyat,,True
+S0461,S08579,Hüzün & Ayrılık,,True
+S0462,S17502,Yaşam & Felsefe,Doğa,True
+S0463,S02278,Toplum & Sitem,,True
+S0464,S08841,Aşk & Romantizm,,True
+S0465,S08545,Aşk & Romantizm,,True
+S0466,S08630,Aşk & Romantizm,,True
+S0467,S08796,Aşk & Romantizm,,True
+S0468,S17505,Toplum & Sitem,,False
+S0469,S08442,Aşk & Romantizm,Doğa,True
+S0470,S08322,Aşk & Romantizm,,True
+S0471,S16878,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0472,S15482,İnanç & Maneviyat,,True
+S0473,S02446,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0474,S09602,Aşk & Romantizm,İnanç & Maneviyat,True
+S0475,S07789,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0476,S08926,Aşk & Romantizm,,True
+S0477,S07408,Yaşam & Felsefe,,True
+S0478,S07780,Yaşam & Felsefe,,True
+S0479,S06676,Şehir & Mekân,Aşk & Romantizm,True
+S0480,S00820,Aşk & Romantizm,,True
+S0481,S10819,Yaşam & Felsefe,,False
+S0482,S09489,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0483,S08580,Aşk & Romantizm,,True
+S0484,S02451,Şehir & Mekân,Aşk & Romantizm,True
+S0485,S08901,Doğa,Aşk & Romantizm,True
+S0486,S09500,İnanç & Maneviyat,,True
+S0487,S08520,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0488,S00876,Aile & Çocuk,,True
+S0489,S08481,Yaşam & Felsefe,Toplum & Sitem,True
+S0490,S17483,Hüzün & Ayrılık,,True
+S0491,S00867,Toplum & Sitem,,False
+S0492,S08503,Aşk & Romantizm,,True
+S0493,S10904,Aşk & Romantizm,Yaşam & Felsefe,True
+S0494,S16416,Şehir & Mekân,Yaşam & Felsefe,True
+S0495,S02324,Yaşam & Felsefe,Toplum & Sitem,True
+S0496,S08770,Aşk & Romantizm,,True
+S0497,S02432,Aşk & Romantizm,,True
+S0498,S10815,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0499,S08420,İnanç & Maneviyat,,True
+S0500,S09517,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0501,S08756,Aşk & Romantizm,,True
+S0502,S08877,Şehir & Mekân,Aşk & Romantizm,True
+S0503,S16309,Aşk & Romantizm,,True
+S0504,S06683,Aile & Çocuk,,True
+S0505,S02355,Hüzün & Ayrılık,,True
+S0506,S16900,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0507,S09605,İnanç & Maneviyat,,True
+S0508,S15536,İnanç & Maneviyat,Toplum & Sitem,True
+S0509,S00894,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0510,S02468,Yaşam & Felsefe,,True
+S0511,S02427,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0512,S08557,Yaşam & Felsefe,Toplum & Sitem,True
+S0513,S08752,Toplum & Sitem,İnanç & Maneviyat,True
+S0514,S08712,Aşk & Romantizm,,True
+S0515,S05683,Vatan & Tarih,Doğa,True
+S0516,S16872,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0517,S01768,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0518,S00908,Aşk & Romantizm,,True
+S0519,S10796,Yaşam & Felsefe,Toplum & Sitem,True
+S0520,S09540,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0521,S08665,Aşk & Romantizm,,True
+S0522,S10938,Yaşam & Felsefe,Hüzün & Ayrılık,False
+S0523,S09541,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0524,S08530,Aşk & Romantizm,,True
+S0525,S08934,İnanç & Maneviyat,,True
+S0526,S08865,Aşk & Romantizm,,True
+S0527,S00775,Yaşam & Felsefe,,True
+S0528,S08745,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0529,S02345,Hüzün & Ayrılık,Vatan & Tarih,True
+S0530,S02373,Hüzün & Ayrılık,,True
+S0531,S08562,Aşk & Romantizm,,True
+S0532,S08507,Vatan & Tarih,,True
+S0533,S00897,Toplum & Sitem,Hüzün & Ayrılık,False
+S0534,S02462,Hüzün & Ayrılık,Aşk & Romantizm,False
+S0535,S10799,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0536,S10900,Yaşam & Felsefe,,True
+S0537,S08629,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0538,S08511,Aşk & Romantizm,,True
+S0539,S08869,İnanç & Maneviyat,,False
+S0540,S08675,Aşk & Romantizm,,True
+S0541,S08638,Aşk & Romantizm,,True
+S0542,S00927,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0543,S08586,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0544,S08475,Aşk & Romantizm,Doğa,True
+S0545,S10610,Yaşam & Felsefe,Aile & Çocuk,True
+S0546,S01752,Hüzün & Ayrılık,Toplum & Sitem,True
+S0547,S17478,Toplum & Sitem,Yaşam & Felsefe,True
+S0548,S15539,İnanç & Maneviyat,,True
+S0549,S07766,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0550,S00863,Aşk & Romantizm,,True
+S0551,S10625,Aşk & Romantizm,,True
+S0552,S09586,Yaşam & Felsefe,,False
+S0553,S00925,Yaşam & Felsefe,Doğa,True
+S0554,S07776,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0555,S08654,Aşk & Romantizm,,True
+S0556,S08436,Aşk & Romantizm,,True
+S0557,S08897,Aşk & Romantizm,,True
+S0558,S08661,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0559,S09515,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0560,S08406,Aşk & Romantizm,,True
+S0561,S09983,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0562,S01724,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0563,S06696,Aşk & Romantizm,,True
+S0564,S15486,İnanç & Maneviyat,,True
+S0565,S13850,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0566,S13854,Doğa,Aşk & Romantizm,True
+S0567,S18620,Hüzün & Ayrılık,,True
+S0568,S10917,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0569,S15508,İnanç & Maneviyat,,True
+S0570,S08909,Aşk & Romantizm,,True
+S0571,S10814,Aşk & Romantizm,,True
+S0572,S08773,Aşk & Romantizm,,True
+S0573,S08671,Aşk & Romantizm,Doğa,True
+S0574,S02430,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0575,S08551,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0576,S13655,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0577,S00855,Yaşam & Felsefe,Doğa,False
+S0578,S00807,Toplum & Sitem,,True
+S0579,S09508,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0580,S08596,Aşk & Romantizm,,True
+S0581,S14358,Aşk & Romantizm,,True
+S0582,S08807,Aşk & Romantizm,,True
+S0583,S16446,Aşk & Romantizm,,True
+S0584,S08716,Hüzün & Ayrılık,,True
+S0585,S00935,Yaşam & Felsefe,,True
+S0586,S02372,Toplum & Sitem,Hüzün & Ayrılık,True
+S0587,S16876,Aile & Çocuk,Hüzün & Ayrılık,True
+S0588,S10928,Aşk & Romantizm,Yaşam & Felsefe,True
+S0589,S05673,Toplum & Sitem,Vatan & Tarih,True
+S0590,S08531,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0591,S08578,Aşk & Romantizm,,True
+S0592,S16870,Aile & Çocuk,Hüzün & Ayrılık,True
+S0593,S09528,Yaşam & Felsefe,,True
+S0594,S08870,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0595,S09527,İnanç & Maneviyat,Aşk & Romantizm,True
+S0596,S08611,Vatan & Tarih,Yaşam & Felsefe,True
+S0597,S08417,Aşk & Romantizm,,True
+S0598,S06681,Aşk & Romantizm,,True
+S0599,S05656,Aşk & Romantizm,,True
+S0600,S10894,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0601,S15523,İnanç & Maneviyat,,True
+S0602,S14359,Toplum & Sitem,,True
+S0603,S08806,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0604,S16449,Yaşam & Felsefe,,True
+S0605,S08577,Aşk & Romantizm,,True
+S0606,S02470,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0607,S02457,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0608,S10888,Aşk & Romantizm,Yaşam & Felsefe,True
+S0609,S09558,İnanç & Maneviyat,,True
+S0610,S00938,Toplum & Sitem,,True
+S0611,S00777,Toplum & Sitem,Yaşam & Felsefe,False
+S0612,S01714,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0613,S02306,İnanç & Maneviyat,Toplum & Sitem,True
+S0614,S08859,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0615,S08903,Aşk & Romantizm,,True
+S0616,S15378,Aşk & Romantizm,,True
+S0617,S00906,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0618,S08508,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0619,S08771,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0620,S09570,İnanç & Maneviyat,,True
+S0621,S09543,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0622,S08518,Aşk & Romantizm,,True
+S0623,S00907,Aşk & Romantizm,,True
+S0624,S15506,İnanç & Maneviyat,Yaşam & Felsefe,False
+S0625,S09599,İnanç & Maneviyat,Yaşam & Felsefe,False
+S0626,S02245,Yaşam & Felsefe,Toplum & Sitem,True
+S0627,S13677,Toplum & Sitem,Yaşam & Felsefe,True
+S0628,S07765,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0629,S02465,Aşk & Romantizm,,True
+S0630,S02435,Şehir & Mekân,,True
+S0631,S09585,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0632,S17961,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0633,S15556,İnanç & Maneviyat,Toplum & Sitem,True
+S0634,S16451,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0635,S01749,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0636,S16898,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0637,S08533,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0638,S08462,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0639,S08565,Aşk & Romantizm,,True
+S0640,S08792,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0641,S00768,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0642,S08776,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0643,S08426,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0644,S02460,Şehir & Mekân,Hüzün & Ayrılık,True
+S0645,S00770,Doğa,Hüzün & Ayrılık,False
+S0646,S02241,Yaşam & Felsefe,Toplum & Sitem,True
+S0647,S08506,Yaşam & Felsefe,,True
+S0648,S08778,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0649,S00805,Toplum & Sitem,Aşk & Romantizm,True
+S0650,S08501,Aşk & Romantizm,,True
+S0651,S02277,Vatan & Tarih,İnanç & Maneviyat,True
+S0652,S00904,Aşk & Romantizm,Şehir & Mekân,True
+S0653,S10936,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0654,S08902,Aşk & Romantizm,,True
+S0655,S08805,Şehir & Mekân,Aşk & Romantizm,True
+S0656,S15535,İnanç & Maneviyat,,True
+S0657,S09973,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0658,S08881,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0659,S16314,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0660,S08541,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0661,S17575,Doğa,Aşk & Romantizm,False
+S0662,S08821,Aşk & Romantizm,,True
+S0663,S17507,Yaşam & Felsefe,Aile & Çocuk,False
+S0664,S06682,Hüzün & Ayrılık,Toplum & Sitem,True
+S0665,S02453,Yaşam & Felsefe,,True
+S0666,S08329,Toplum & Sitem,Aşk & Romantizm,True
+S0667,S02458,Şehir & Mekân,İnanç & Maneviyat,True
+S0668,S08864,Doğa,,True
+S0669,S08827,Aşk & Romantizm,,True
+S0670,S10804,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0671,S07781,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0672,S08512,Aşk & Romantizm,,True
+S0673,S08554,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0674,S10929,Toplum & Sitem,Hüzün & Ayrılık,True
+S0675,S08666,Aşk & Romantizm,,True
+S0676,S08801,Aşk & Romantizm,,True
+S0677,S13653,Aşk & Romantizm,,False
+S0678,S08639,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0679,S02249,Vatan & Tarih,İnanç & Maneviyat,True
+S0680,S09587,İnanç & Maneviyat,,True
+S0681,S08848,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0682,S09536,Yaşam & Felsefe,,False
+S0683,S16889,Yaşam & Felsefe,,True
+S0684,S00832,Yaşam & Felsefe,Aşk & Romantizm,True
+S0685,S07403,Yaşam & Felsefe,Doğa,True
+S0686,S08539,Aşk & Romantizm,,True
+S0687,S00789,Toplum & Sitem,,True
+S0688,S01770,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0689,S10895,Toplum & Sitem,,True
+S0690,S15502,İnanç & Maneviyat,,True
+S0691,S08495,Hüzün & Ayrılık,Doğa,True
+S0692,S16423,Aile & Çocuk,Yaşam & Felsefe,True
+S0693,S08874,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0694,S00852,Toplum & Sitem,,True
+S0695,S15550,İnanç & Maneviyat,Toplum & Sitem,True
+S0696,S02334,Yaşam & Felsefe,,True
+S0697,S09493,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0698,S09545,İnanç & Maneviyat,,True
+S0699,S16886,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0700,S08590,Aşk & Romantizm,,True
+S0701,S09572,Yaşam & Felsefe,,False
+S0702,S16462,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0703,S08464,Doğa,Aşk & Romantizm,True
+S0704,S02336,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0705,S09503,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0706,S05693,Vatan & Tarih,Doğa,True
+S0707,S08582,Aşk & Romantizm,,True
+S0708,S00767,Aile & Çocuk,,True
+S0709,S00771,Aşk & Romantizm,Toplum & Sitem,True
+S0710,S02450,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0711,S10941,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0712,S16869,Aşk & Romantizm,Doğa,True
+S0713,S08625,Aşk & Romantizm,,True
+S0714,S05695,Toplum & Sitem,Vatan & Tarih,True
+S0715,S17959,Hüzün & Ayrılık,,True
+S0716,S01774,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0717,S08703,Aşk & Romantizm,,True
+S0718,S00793,Toplum & Sitem,Vatan & Tarih,True
+S0719,S10180,İnanç & Maneviyat,,True
+S0720,S08910,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0721,S08898,Aşk & Romantizm,,True
+S0722,S08598,Şehir & Mekân,Aşk & Romantizm,True
+S0723,S08780,Aşk & Romantizm,İnanç & Maneviyat,True
+S0724,S08678,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0725,S08651,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0726,S08867,Hüzün & Ayrılık,,True
+S0727,S08584,Aşk & Romantizm,,True
+S0728,S08892,Aşk & Romantizm,,True
+S0729,S02300,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0730,S00790,Yaşam & Felsefe,,False
+S0731,S05660,Doğa,,True
+S0732,S08532,Aşk & Romantizm,,True
+S0733,S00813,Doğa,,True
+S0734,S00873,Toplum & Sitem,,False
+S0735,S05675,Hüzün & Ayrılık,Toplum & Sitem,True
+S0736,S00821,Doğa,,True
+S0737,S08846,Doğa,Aşk & Romantizm,True
+S0738,S01772,Hüzün & Ayrılık,Doğa,True
+S0739,S00888,Doğa,Yaşam & Felsefe,True
+S0740,S09525,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0741,S09984,Hüzün & Ayrılık,,True
+S0742,S00838,Aile & Çocuk,,True
+S0743,S15497,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0744,S10633,Toplum & Sitem,Şehir & Mekân,True
+S0745,S08747,Aşk & Romantizm,Doğa,True
+S0746,S00811,Aşk & Romantizm,,True
+S0747,S15374,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0748,S08482,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0749,S08912,Aşk & Romantizm,,True
+S0750,S15471,İnanç & Maneviyat,,True
+S0751,S09539,İnanç & Maneviyat,Toplum & Sitem,True
+S0752,S08829,Yaşam & Felsefe,,True
+S0753,S08492,Yaşam & Felsefe,,True
+S0754,S10809,Yaşam & Felsefe,,True
+S0755,S08563,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0756,S08424,Aşk & Romantizm,,True
+S0757,S08853,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0758,S15474,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0759,S08809,Hüzün & Ayrılık,,True
+S0760,S09518,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0761,S00826,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0762,S08930,Aşk & Romantizm,,True
+S0763,S00859,Toplum & Sitem,Yaşam & Felsefe,True
+S0764,S08626,Aşk & Romantizm,,True
+S0765,S08725,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0766,S01751,Doğa,Aşk & Romantizm,True
+S0767,S02343,Toplum & Sitem,Vatan & Tarih,True
+S0768,S08655,Aşk & Romantizm,,True
+S0769,S05688,Hüzün & Ayrılık,Toplum & Sitem,True
+S0770,S08478,Aşk & Romantizm,,True
+S0771,S13652,Toplum & Sitem,Yaşam & Felsefe,True
+S0772,S08799,Aşk & Romantizm,,True
+S0773,S01731,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0774,S10188,İnanç & Maneviyat,,True
+S0775,S09576,İnanç & Maneviyat,Aşk & Romantizm,True
+S0776,S00877,Doğa,Hüzün & Ayrılık,True
+S0777,S10908,Hüzün & Ayrılık,Toplum & Sitem,True
+S0778,S00808,Yaşam & Felsefe,Doğa,True
+S0779,S08706,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0780,S10798,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0781,S01763,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0782,S08860,Hüzün & Ayrılık,,True
+S0783,S00818,Yaşam & Felsefe,Doğa,True
+S0784,S10795,Doğa,Hüzün & Ayrılık,True
+S0785,S08504,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0786,S00834,Toplum & Sitem,,True
+S0787,S15485,Toplum & Sitem,İnanç & Maneviyat,True
+S0788,S10909,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0789,S08899,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0790,S08858,Yaşam & Felsefe,,True
+S0791,S01735,Aşk & Romantizm,,True
+S0792,S00905,Aşk & Romantizm,Şehir & Mekân,True
+S0793,S00900,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0794,S00847,Toplum & Sitem,,True
+S0795,S12780,Doğa,,True
+S0796,S00872,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0797,S11697,Doğa,Yaşam & Felsefe,True
+S0798,S08500,Aşk & Romantizm,,True
+S0799,S08769,Aşk & Romantizm,,True
+S0800,S08439,Aşk & Romantizm,,True
+S0801,S00936,Aile & Çocuk,Toplum & Sitem,True
+S0802,S02287,Yaşam & Felsefe,Toplum & Sitem,True
+S0803,S02445,Vatan & Tarih,,True
+S0804,S08405,Aşk & Romantizm,,True
+S0805,S11935,Aşk & Romantizm,,True
+S0806,S05657,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0807,S17298,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0808,S00864,Aşk & Romantizm,Doğa,True
+S0809,S10621,Yaşam & Felsefe,,True
+S0810,S17960,Toplum & Sitem,Yaşam & Felsefe,True
+S0811,S08697,Aşk & Romantizm,İnanç & Maneviyat,True
+S0812,S10913,Hüzün & Ayrılık,Toplum & Sitem,True
+S0813,S08878,Aşk & Romantizm,,True
+S0814,S07778,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0815,S00869,Toplum & Sitem,,True
+S0816,S08321,Yaşam & Felsefe,Aşk & Romantizm,True
+S0817,S00840,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0818,S15541,İnanç & Maneviyat,,True
+S0819,S16411,Aşk & Romantizm,,True
+S0820,S16307,Toplum & Sitem,,True
+S0821,S02440,Hüzün & Ayrılık,,True
+S0822,S15490,İnanç & Maneviyat,,True
+S0823,S15370,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0824,S13681,Toplum & Sitem,Yaşam & Felsefe,True
+S0825,S08722,Aşk & Romantizm,,True
+S0826,S08693,Aşk & Romantizm,,True
+S0827,S06694,Vatan & Tarih,Toplum & Sitem,True
+S0828,S02261,Toplum & Sitem,Yaşam & Felsefe,True
+S0829,S14360,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0830,S02325,Yaşam & Felsefe,Toplum & Sitem,True
+S0831,S02443,Vatan & Tarih,,True
+S0832,S08824,Şehir & Mekân,Doğa,True
+S0833,S00884,Toplum & Sitem,Şehir & Mekân,True
+S0834,S17486,Hüzün & Ayrılık,Toplum & Sitem,True
+S0835,S08633,Aşk & Romantizm,,True
+S0836,S02288,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0837,S10193,İnanç & Maneviyat,Aşk & Romantizm,True
+S0838,S10935,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0839,S00837,Aile & Çocuk,Hüzün & Ayrılık,True
+S0840,S00861,Doğa,Yaşam & Felsefe,True
+S0841,S08890,Aşk & Romantizm,,True
+S0842,S00799,Yaşam & Felsefe,,True
+S0843,S08759,Doğa,,True
+S0844,S10607,Vatan & Tarih,Toplum & Sitem,False
+S0845,S08407,Hüzün & Ayrılık,Şehir & Mekân,True
+S0846,S08403,Hüzün & Ayrılık,Şehir & Mekân,True
+S0847,S08731,Aşk & Romantizm,,True
+S0848,S08676,Aşk & Romantizm,,True
+S0849,S10823,Toplum & Sitem,,True
+S0850,S15548,İnanç & Maneviyat,,True
+S0851,S08948,Aşk & Romantizm,,True
+S0852,S10807,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0853,S00843,Aşk & Romantizm,Aile & Çocuk,True
+S0854,S00851,Yaşam & Felsefe,Aşk & Romantizm,True
+S0855,S08876,Aşk & Romantizm,,True
+S0856,S00849,Toplum & Sitem,,True
+S0857,S08416,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0858,S09497,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0859,S08636,Aşk & Romantizm,,True
+S0860,S17339,Toplum & Sitem,,True
+S0861,S09986,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0862,S08323,Hüzün & Ayrılık,Yaşam & Felsefe,False
+S0863,S08730,Doğa,,True
+S0864,S08604,Aşk & Romantizm,,True
+S0865,S08822,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0866,S10892,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0867,S08954,Aşk & Romantizm,Yaşam & Felsefe,True
+S0868,S10943,Toplum & Sitem,Vatan & Tarih,True
+S0869,S10630,Yaşam & Felsefe,,True
+S0870,S07414,Yaşam & Felsefe,Doğa,True
+S0871,S15500,İnanç & Maneviyat,,True
+S0872,S09512,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0873,S10942,İnanç & Maneviyat,Toplum & Sitem,True
+S0874,S00871,Aşk & Romantizm,,True
+S0875,S08569,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0876,S15511,Hüzün & Ayrılık,İnanç & Maneviyat,True
+S0877,S08648,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0878,S16319,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0879,S08786,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0880,S11692,İnanç & Maneviyat,Doğa,True
+S0881,S09577,Yaşam & Felsefe,,True
+S0882,S00828,Toplum & Sitem,,True
+S0883,S02344,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0884,S08812,Aşk & Romantizm,,True
+S0885,S08738,Hüzün & Ayrılık,Vatan & Tarih,True
+S0886,S09553,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0887,S02266,Yaşam & Felsefe,Aile & Çocuk,True
+S0888,S02242,Vatan & Tarih,,True
+S0889,S00913,Doğa,Yaşam & Felsefe,True
+S0890,S16461,Aşk & Romantizm,,True
+S0891,S06679,Hüzün & Ayrılık,Toplum & Sitem,True
+S0892,S13839,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0893,S00885,Toplum & Sitem,Yaşam & Felsefe,True
+S0894,S10797,Aşk & Romantizm,,True
+S0895,S10793,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0896,S02290,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0897,S17466,İnanç & Maneviyat,,True
+S0898,S15555,İnanç & Maneviyat,Toplum & Sitem,True
+S0899,S08938,Aşk & Romantizm,,True
+S0900,S00774,Aşk & Romantizm,Doğa,False
+S0901,S08408,Aşk & Romantizm,,True
+S0902,S08927,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0903,S08668,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0904,S02299,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0905,S08842,Aşk & Romantizm,,True
+S0906,S08553,Yaşam & Felsefe,,True
+S0907,S06695,Aşk & Romantizm,Şehir & Mekân,True
+S0908,S10930,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0909,S14371,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0910,S08517,Hüzün & Ayrılık,Doğa,True
+S0911,S08868,Aşk & Romantizm,,True
+S0912,S15484,İnanç & Maneviyat,Toplum & Sitem,True
+S0913,S08882,Aşk & Romantizm,,True
+S0914,S08419,Aşk & Romantizm,Yaşam & Felsefe,True
+S0915,S08683,İnanç & Maneviyat,,True
+S0916,S16424,Şehir & Mekân,Aşk & Romantizm,True
+S0917,S00912,Aşk & Romantizm,,True
+S0918,S08460,Aşk & Romantizm,Yaşam & Felsefe,True
+S0919,S10199,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0920,S08699,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0921,S16443,Toplum & Sitem,Aşk & Romantizm,False
+S0922,S08828,Aşk & Romantizm,,True
+S0923,S08691,Aşk & Romantizm,,True
+S0924,S08498,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0925,S01723,Hüzün & Ayrılık,Aile & Çocuk,True
+S0926,S17468,İnanç & Maneviyat,Aşk & Romantizm,False
+S0927,S08657,Aşk & Romantizm,,True
+S0928,S16457,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0929,S09588,Hüzün & Ayrılık,Aile & Çocuk,True
+S0930,S12773,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0931,S08945,Aşk & Romantizm,,True
+S0932,S18497,İnanç & Maneviyat,,True
+S0933,S00772,Toplum & Sitem,Vatan & Tarih,False
+S0934,S08906,Aşk & Romantizm,,True
+S0935,S08627,Aşk & Romantizm,Şehir & Mekân,True
+S0936,S10896,Yaşam & Felsefe,Doğa,True
+S0937,S05685,Vatan & Tarih,Doğa,True
+S0938,S08743,Aşk & Romantizm,,True
+S0939,S08695,Vatan & Tarih,Hüzün & Ayrılık,True
+S0940,S02471,Şehir & Mekân,Vatan & Tarih,True
+S0941,S09594,Aşk & Romantizm,,True
+S0942,S10822,Toplum & Sitem,Yaşam & Felsefe,True
+S0943,S10628,Toplum & Sitem,Vatan & Tarih,True
+S0944,S02302,İnanç & Maneviyat,Yaşam & Felsefe,True
+S0945,S08924,Hüzün & Ayrılık,,True
+S0946,S10921,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0947,S06678,Aşk & Romantizm,,True
+S0948,S10612,Yaşam & Felsefe,Aşk & Romantizm,True
+S0949,S14627,Yaşam & Felsefe,,True
+S0950,S00910,Aşk & Romantizm,,True
+S0951,S08484,Hüzün & Ayrılık,Doğa,True
+S0952,S10810,Aşk & Romantizm,,True
+S0953,S02257,Toplum & Sitem,İnanç & Maneviyat,True
+S0954,S15472,İnanç & Maneviyat,,True
+S0955,S16881,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0956,S08327,Aile & Çocuk,,True
+S0957,S08490,Hüzün & Ayrılık,Aşk & Romantizm,False
+S0958,S15518,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0959,S02248,Toplum & Sitem,İnanç & Maneviyat,True
+S0960,S09575,İnanç & Maneviyat,Aşk & Romantizm,True
+S0961,S02251,Toplum & Sitem,İnanç & Maneviyat,True
+S0962,S15476,İnanç & Maneviyat,,True
+S0963,S15494,İnanç & Maneviyat,Vatan & Tarih,True
+S0964,S01771,Toplum & Sitem,,True
+S0965,S08845,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0966,S00846,Aşk & Romantizm,,True
+S0967,S00916,Aşk & Romantizm,,True
+S0968,S08774,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0969,S10802,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0970,S09490,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0971,S08631,Aşk & Romantizm,İnanç & Maneviyat,True
+S0972,S15493,Hüzün & Ayrılık,Aşk & Romantizm,True
+S0973,S08514,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0974,S10192,Aşk & Romantizm,Toplum & Sitem,False
+S0975,S00901,Doğa,,True
+S0976,S10618,Yaşam & Felsefe,İnanç & Maneviyat,True
+S0977,S08893,Aşk & Romantizm,,True
+S0978,S15381,Aşk & Romantizm,Hüzün & Ayrılık,True
+S0979,S08783,Doğa,Yaşam & Felsefe,True
+S0980,S07764,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0981,S05702,Toplum & Sitem,,True
+S0982,S08466,Aşk & Romantizm,,True
+S0983,S10931,Yaşam & Felsefe,Aşk & Romantizm,True
+S0984,S08463,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S0985,S15530,İnanç & Maneviyat,,True
+S0986,S05672,Hüzün & Ayrılık,Şehir & Mekân,True
+S0987,S15525,İnanç & Maneviyat,,True
+S0988,S06692,Toplum & Sitem,,True
+S0989,S00765,Yaşam & Felsefe,,True
+S0990,S15546,İnanç & Maneviyat,,True
+S0991,S05690,Toplum & Sitem,,True
+S0992,S08854,Aşk & Romantizm,,True
+S0993,S08788,Aşk & Romantizm,,True
+S0994,S16897,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S0995,S08434,Yaşam & Felsefe,,True
+S0996,S15477,İnanç & Maneviyat,,True
+S0997,S00823,Toplum & Sitem,,True
+S0998,S08597,Aşk & Romantizm,,True
+S0999,S15503,İnanç & Maneviyat,,True
+S1000,S18499,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1001,S08612,Aşk & Romantizm,,True
+S1002,S01716,Hüzün & Ayrılık,Aile & Çocuk,True
+S1003,S08409,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1004,S00893,Doğa,,True
+S1005,S00804,Toplum & Sitem,,True
+S1006,S08489,Aşk & Romantizm,,True
+S1007,S08817,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1008,S08673,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1009,S00857,Toplum & Sitem,Aile & Çocuk,False
+S1010,S17962,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1011,S01728,Hüzün & Ayrılık,Aile & Çocuk,True
+S1012,S08835,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1013,S13676,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1014,S08746,Yaşam & Felsefe,Aşk & Romantizm,True
+S1015,S07771,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1016,S02294,Yaşam & Felsefe,İnanç & Maneviyat,True
+S1017,S00835,Toplum & Sitem,,True
+S1018,S08763,Aşk & Romantizm,,True
+S1019,S00899,Doğa,Yaşam & Felsefe,True
+S1020,S02436,Doğa,,True
+S1021,S09563,Yaşam & Felsefe,,True
+S1022,S02467,Şehir & Mekân,İnanç & Maneviyat,True
+S1023,S17508,Toplum & Sitem,Yaşam & Felsefe,True
+S1024,S16453,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1025,S08458,Aşk & Romantizm,Doğa,True
+S1026,S05662,Aşk & Romantizm,,True
+S1027,S00794,Doğa,Yaşam & Felsefe,True
+S1028,S09533,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1029,S16310,Hüzün & Ayrılık,Toplum & Sitem,True
+S1030,S08905,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1031,S00940,Yaşam & Felsefe,,True
+S1032,S08872,Doğa,Aşk & Romantizm,True
+S1033,S08450,Yaşam & Felsefe,,True
+S1034,S08913,Aşk & Romantizm,,True
+S1035,S09524,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1036,S08547,Aşk & Romantizm,,True
+S1037,S08710,Aşk & Romantizm,,True
+S1038,S08617,Doğa,,True
+S1039,S02259,Toplum & Sitem,,True
+S1040,S08692,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1041,S16458,Aşk & Romantizm,Toplum & Sitem,True
+S1042,S13838,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1043,S08894,Aşk & Romantizm,,True
+S1044,S00875,Doğa,Yaşam & Felsefe,True
+S1045,S08528,Aşk & Romantizm,,True
+S1046,S08850,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1047,S08907,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1048,S09551,İnanç & Maneviyat,,True
+S1049,S08844,Aşk & Romantizm,,True
+S1050,S15372,Yaşam & Felsefe,Toplum & Sitem,True
+S1051,S08810,Aşk & Romantizm,,True
+S1052,S08694,Aşk & Romantizm,,True
+S1053,S08677,Aşk & Romantizm,,True
+S1054,S08413,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1055,S02318,Aşk & Romantizm,,True
+S1056,S00841,Aşk & Romantizm,,True
+S1057,S08331,Aşk & Romantizm,Hüzün & Ayrılık,False
+S1058,S07405,Yaşam & Felsefe,,True
+S1059,S01722,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1060,S09535,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1061,S17340,Yaşam & Felsefe,,True
+S1062,S09595,Yaşam & Felsefe,Aşk & Romantizm,True
+S1063,S15499,İnanç & Maneviyat,Hüzün & Ayrılık,True
+S1064,S08555,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1065,S00827,Aile & Çocuk,,True
+S1066,S08832,Aşk & Romantizm,,True
+S1067,S10631,Doğa,Yaşam & Felsefe,True
+S1068,S16863,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1069,S02341,Aşk & Romantizm,,True
+S1070,S00802,Aşk & Romantizm,Yaşam & Felsefe,False
+S1071,S08622,Doğa,Aşk & Romantizm,True
+S1072,S15552,İnanç & Maneviyat,,True
+S1073,S10187,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1074,S08937,Aşk & Romantizm,,True
+S1075,S08698,Aşk & Romantizm,,True
+S1076,S01747,Aşk & Romantizm,Toplum & Sitem,True
+S1077,S08879,Doğa,Hüzün & Ayrılık,True
+S1078,S08415,Toplum & Sitem,,True
+S1079,S08635,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1080,S08720,Aşk & Romantizm,,True
+S1081,S15553,İnanç & Maneviyat,,True
+S1082,S08688,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1083,S07769,Yaşam & Felsefe,,True
+S1084,S08785,Hüzün & Ayrılık,,True
+S1085,S08576,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1086,S00881,Doğa,Yaşam & Felsefe,True
+S1087,S07774,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1088,S16887,Şehir & Mekân,Aşk & Romantizm,True
+S1089,S08929,Aşk & Romantizm,Doğa,True
+S1090,S08564,Aşk & Romantizm,,True
+S1091,S16894,Aşk & Romantizm,Şehir & Mekân,True
+S1092,S00856,Aile & Çocuk,Aşk & Romantizm,True
+S1093,S08808,Aşk & Romantizm,,True
+S1094,S10818,Aşk & Romantizm,,True
+S1095,S16893,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1096,S08713,Aşk & Romantizm,,True
+S1097,S08457,İnanç & Maneviyat,,True
+S1098,S00776,Aşk & Romantizm,,True
+S1099,S07406,Yaşam & Felsefe,,True
+S1100,S02347,Vatan & Tarih,,True
+S1101,S09562,Aşk & Romantizm,,True
+S1102,S08650,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1103,S13841,Aşk & Romantizm,,True
+S1104,S16860,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1105,S08649,Aşk & Romantizm,,True
+S1106,S08811,Aşk & Romantizm,,True
+S1107,S00929,Doğa,Aşk & Romantizm,True
+S1108,S08855,Aşk & Romantizm,,True
+S1109,S11691,Yaşam & Felsefe,,True
+S1110,S02301,Yaşam & Felsefe,,True
+S1111,S05658,Aşk & Romantizm,,True
+S1112,S16865,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1113,S09532,Aşk & Romantizm,,True
+S1114,S08474,Hüzün & Ayrılık,,True
+S1115,S09505,İnanç & Maneviyat,,True
+S1116,S08728,Doğa,Yaşam & Felsefe,True
+S1117,S15513,İnanç & Maneviyat,Toplum & Sitem,True
+S1118,S08721,Doğa,Yaşam & Felsefe,True
+S1119,S10616,Toplum & Sitem,,True
+S1120,S08480,Aşk & Romantizm,Yaşam & Felsefe,False
+S1121,S00787,Hüzün & Ayrılık,,True
+S1122,S05684,Yaşam & Felsefe,Doğa,True
+S1123,S15380,Hüzün & Ayrılık,Doğa,True
+S1124,S05664,Yaşam & Felsefe,Toplum & Sitem,True
+S1125,S08318,Aile & Çocuk,Aşk & Romantizm,True
+S1126,S08432,Doğa,,True
+S1127,S01776,Toplum & Sitem,,True
+S1128,S08871,Aşk & Romantizm,,True
+S1129,S12772,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1130,S09501,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1131,S17488,Hüzün & Ayrılık,Şehir & Mekân,True
+S1132,S00860,Hüzün & Ayrılık,Doğa,True
+S1133,S09498,İnanç & Maneviyat,,True
+S1134,S09566,Aşk & Romantizm,İnanç & Maneviyat,True
+S1135,S09589,İnanç & Maneviyat,Aşk & Romantizm,False
+S1136,S08656,Aşk & Romantizm,,True
+S1137,S15542,İnanç & Maneviyat,,True
+S1138,S08956,Aşk & Romantizm,,True
+S1139,S00921,İnanç & Maneviyat,,True
+S1140,S09596,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1141,S15496,İnanç & Maneviyat,,True
+S1142,S18622,Toplum & Sitem,Doğa,True
+S1143,S08749,Aşk & Romantizm,,True
+S1144,S08540,Aşk & Romantizm,,True
+S1145,S08663,Vatan & Tarih,,True
+S1146,S14632,Yaşam & Felsefe,,True
+S1147,S08446,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1148,S08519,Hüzün & Ayrılık,,True
+S1149,S10196,İnanç & Maneviyat,Toplum & Sitem,True
+S1150,S09985,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1151,S08761,Aşk & Romantizm,,True
+S1152,S08471,Aşk & Romantizm,,True
+S1153,S08593,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1154,S10620,Yaşam & Felsefe,Aşk & Romantizm,True
+S1155,S15538,İnanç & Maneviyat,,True
+S1156,S10611,Yaşam & Felsefe,Doğa,True
+S1157,S08750,Vatan & Tarih,,True
+S1158,S00883,Aşk & Romantizm,Yaşam & Felsefe,True
+S1159,S08700,Aşk & Romantizm,,True
+S1160,S09578,Yaşam & Felsefe,,True
+S1161,S08790,Aşk & Romantizm,,True
+S1162,S00886,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1163,S08616,Aşk & Romantizm,,True
+S1164,S16884,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1165,S08595,Aşk & Romantizm,,True
+S1166,S05703,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1167,S02326,Yaşam & Felsefe,,True
+S1168,S08615,Aşk & Romantizm,,True
+S1169,S08895,Aşk & Romantizm,Yaşam & Felsefe,True
+S1170,S08782,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1171,S08826,Aşk & Romantizm,,True
+S1172,S00812,Toplum & Sitem,Vatan & Tarih,True
+S1173,S15487,İnanç & Maneviyat,,True
+S1174,S08951,Yaşam & Felsefe,,True
+S1175,S08836,Yaşam & Felsefe,Aşk & Romantizm,True
+S1176,S08733,Vatan & Tarih,,True
+S1177,S18624,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1178,S00769,Yaşam & Felsefe,Doğa,True
+S1179,S09492,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1180,S15498,İnanç & Maneviyat,,True
+S1181,S02316,İnanç & Maneviyat,,True
+S1182,S10933,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1183,S16410,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1184,S08330,Aile & Çocuk,,True
+S1185,S09491,Yaşam & Felsefe,,True
+S1186,S09574,İnanç & Maneviyat,,True
+S1187,S08797,Aşk & Romantizm,,True
+S1188,S15540,İnanç & Maneviyat,Toplum & Sitem,True
+S1189,S02442,Şehir & Mekân,Vatan & Tarih,True
+S1190,S10919,Hüzün & Ayrılık,İnanç & Maneviyat,False
+S1191,S02452,Hüzün & Ayrılık,İnanç & Maneviyat,False
+S1192,S00917,Doğa,,True
+S1193,S10609,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1194,S08534,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1195,S00816,Aile & Çocuk,Aşk & Romantizm,True
+S1196,S15481,İnanç & Maneviyat,Toplum & Sitem,True
+S1197,S08686,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1198,S08793,Aşk & Romantizm,,True
+S1199,S09975,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1200,S10627,Yaşam & Felsefe,Doğa,True
+S1201,S08429,Aşk & Romantizm,,True
+S1202,S08931,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1203,S08613,Aşk & Romantizm,,True
+S1204,S07409,Yaşam & Felsefe,Vatan & Tarih,True
+S1205,S08470,Aşk & Romantizm,,True
+S1206,S02459,Yaşam & Felsefe,,True
+S1207,S00784,Toplum & Sitem,,True
+S1208,S08644,Aşk & Romantizm,,True
+S1209,S00801,Toplum & Sitem,Hüzün & Ayrılık,True
+S1210,S08862,Aşk & Romantizm,Yaşam & Felsefe,True
+S1211,S08787,Yaşam & Felsefe,,True
+S1212,S15545,İnanç & Maneviyat,,True
+S1213,S07763,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1214,S08880,Aşk & Romantizm,,True
+S1215,S08496,Aşk & Romantizm,,True
+S1216,S08718,Aşk & Romantizm,,True
+S1217,S09557,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1218,S10821,Yaşam & Felsefe,,True
+S1219,S02281,Toplum & Sitem,Yaşam & Felsefe,True
+S1220,S10182,İnanç & Maneviyat,,True
+S1221,S08744,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1222,S08448,Yaşam & Felsefe,,True
+S1223,S00922,Doğa,Yaşam & Felsefe,True
+S1224,S08921,Aşk & Romantizm,,True
+S1225,S08813,Aşk & Romantizm,,True
+S1226,S08585,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1227,S08645,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1228,S08529,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1229,S16885,Toplum & Sitem,Hüzün & Ayrılık,True
+S1230,S00782,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1231,S00895,Toplum & Sitem,,True
+S1232,S17574,Toplum & Sitem,,True
+S1233,S08887,Aşk & Romantizm,,True
+S1234,S08940,Aşk & Romantizm,Doğa,True
+S1235,S17570,Aşk & Romantizm,,True
+S1236,S01746,Hüzün & Ayrılık,Toplum & Sitem,True
+S1237,S10194,Yaşam & Felsefe,İnanç & Maneviyat,True
+S1238,S08952,Aşk & Romantizm,,True
+S1239,S17506,Toplum & Sitem,Vatan & Tarih,True
+S1240,S14370,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1241,S08566,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1242,S01727,Toplum & Sitem,Hüzün & Ayrılık,True
+S1243,S02437,Yaşam & Felsefe,Şehir & Mekân,True
+S1244,S08455,Aşk & Romantizm,,True
+S1245,S15488,Aşk & Romantizm,İnanç & Maneviyat,True
+S1246,S14629,Toplum & Sitem,Hüzün & Ayrılık,True
+S1247,S13848,Toplum & Sitem,Hüzün & Ayrılık,True
+S1248,S08476,Doğa,Aşk & Romantizm,True
+S1249,S09565,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1250,S08435,Aşk & Romantizm,,True
+S1251,S00926,Yaşam & Felsefe,Doğa,True
+S1252,S10939,Hüzün & Ayrılık,Doğa,True
+S1253,S10817,Aşk & Romantizm,,True
+S1254,S00781,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1255,S09569,İnanç & Maneviyat,Hüzün & Ayrılık,True
+S1256,S17958,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1257,S08505,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1258,S08618,Yaşam & Felsefe,Aşk & Romantizm,True
+S1259,S15524,İnanç & Maneviyat,,True
+S1260,S09509,İnanç & Maneviyat,,True
+S1261,S14630,Aşk & Romantizm,,False
+S1262,S08919,Aşk & Romantizm,,True
+S1263,S16867,Aile & Çocuk,,True
+S1264,S02346,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1265,S08757,Aşk & Romantizm,,True
+S1266,S02247,Toplum & Sitem,İnanç & Maneviyat,True
+S1267,S00791,Toplum & Sitem,,True
+S1268,S08324,Aşk & Romantizm,,False
+S1269,S17487,Aşk & Romantizm,Hüzün & Ayrılık,False
+S1270,S02252,Yaşam & Felsefe,,True
+S1271,S00803,Yaşam & Felsefe,Doğa,True
+S1272,S08709,Aşk & Romantizm,,True
+S1273,S09538,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1274,S08428,Aşk & Romantizm,,True
+S1275,S17572,Yaşam & Felsefe,,True
+S1276,S17573,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1277,S08647,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1278,S16420,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1279,S08599,Aşk & Romantizm,,True
+S1280,S15491,Yaşam & Felsefe,İnanç & Maneviyat,True
+S1281,S10906,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1282,S10619,Aşk & Romantizm,Doğa,True
+S1283,S14369,Yaşam & Felsefe,,True
+S1284,S16312,Toplum & Sitem,,True
+S1285,S08760,Yaşam & Felsefe,İnanç & Maneviyat,True
+S1286,S00930,Yaşam & Felsefe,Aşk & Romantizm,True
+S1287,S08916,Aşk & Romantizm,,True
+S1288,S10808,İnanç & Maneviyat,,True
+S1289,S08781,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1290,S15379,Aşk & Romantizm,Yaşam & Felsefe,True
+S1291,S08837,Aşk & Romantizm,,True
+S1292,S08873,Aşk & Romantizm,,True
+S1293,S00920,Yaşam & Felsefe,Toplum & Sitem,True
+S1294,S16414,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1295,S08468,Aşk & Romantizm,,True
+S1296,S10190,İnanç & Maneviyat,Toplum & Sitem,True
+S1297,S11690,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1298,S14631,Yaşam & Felsefe,,True
+S1299,S00870,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1300,S08546,Aşk & Romantizm,,True
+S1301,S15526,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1302,S10198,İnanç & Maneviyat,,True
+S1303,S00819,Toplum & Sitem,Hüzün & Ayrılık,True
+S1304,S00919,Toplum & Sitem,Yaşam & Felsefe,False
+S1305,S07413,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1306,S17484,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1307,S01766,Toplum & Sitem,Aşk & Romantizm,True
+S1308,S16875,Hüzün & Ayrılık,Doğa,True
+S1309,S10177,İnanç & Maneviyat,Toplum & Sitem,True
+S1310,S15515,İnanç & Maneviyat,Toplum & Sitem,True
+S1311,S00773,Aşk & Romantizm,Doğa,True
+S1312,S09504,Vatan & Tarih,Hüzün & Ayrılık,True
+S1313,S15544,İnanç & Maneviyat,,True
+S1314,S09555,İnanç & Maneviyat,Aşk & Romantizm,True
+S1315,S08411,Aşk & Romantizm,,True
+S1316,S02296,Toplum & Sitem,,True
+S1317,S08856,Aşk & Romantizm,,True
+S1318,S18623,Hüzün & Ayrılık,Toplum & Sitem,True
+S1319,S08840,Aşk & Romantizm,,True
+S1320,S16871,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1321,S08583,Aşk & Romantizm,,True
+S1322,S05670,Doğa,Yaşam & Felsefe,True
+S1323,S15483,İnanç & Maneviyat,,True
+S1324,S02314,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1325,S15371,Aşk & Romantizm,,True
+S1326,S00918,Aile & Çocuk,,True
+S1327,S08431,Aşk & Romantizm,,True
+S1328,S08600,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1329,S17969,Toplum & Sitem,Yaşam & Felsefe,True
+S1330,S16868,Toplum & Sitem,Hüzün & Ayrılık,False
+S1331,S08509,Toplum & Sitem,Şehir & Mekân,False
+S1332,S08888,Aşk & Romantizm,,True
+S1333,S08447,Aşk & Romantizm,,True
+S1334,S15557,İnanç & Maneviyat,Toplum & Sitem,True
+S1335,S10632,Toplum & Sitem,Vatan & Tarih,True
+S1336,S00914,Aşk & Romantizm,Doğa,True
+S1337,S07412,Aşk & Romantizm,Yaşam & Felsefe,True
+S1338,S08914,Aşk & Romantizm,,True
+S1339,S16862,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1340,S08619,İnanç & Maneviyat,,True
+S1341,S08422,Aşk & Romantizm,Yaşam & Felsefe,True
+S1342,S01739,Hüzün & Ayrılık,Toplum & Sitem,True
+S1343,S10608,Yaşam & Felsefe,Aşk & Romantizm,True
+S1344,S10914,Yaşam & Felsefe,Doğa,False
+S1345,S08568,Doğa,Şehir & Mekân,True
+S1346,S00911,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1347,S08711,Aşk & Romantizm,,True
+S1348,S08941,Aşk & Romantizm,,True
+S1349,S01756,Toplum & Sitem,Hüzün & Ayrılık,True
+S1350,S08843,Aşk & Romantizm,,True
+S1351,S02342,Yaşam & Felsefe,,True
+S1352,S02429,Vatan & Tarih,,True
+S1353,S16313,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1354,S07410,Yaşam & Felsefe,,True
+S1355,S00890,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1356,S10890,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1357,S01761,Hüzün & Ayrılık,Şehir & Mekân,True
+S1358,S08795,Aşk & Romantizm,,True
+S1359,S02285,Vatan & Tarih,Toplum & Sitem,True
+S1360,S16880,Hüzün & Ayrılık,Yaşam & Felsefe,False
+S1361,S16866,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1362,S10614,Yaşam & Felsefe,,True
+S1363,S06690,Toplum & Sitem,Yaşam & Felsefe,True
+S1364,S15519,İnanç & Maneviyat,,True
+S1365,S08814,Aşk & Romantizm,,True
+S1366,S02236,İnanç & Maneviyat,,True
+S1367,S08601,Aşk & Romantizm,,True
+S1368,S00766,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1369,S00879,Toplum & Sitem,Yaşam & Felsefe,True
+S1370,S08658,Aşk & Romantizm,,True
+S1371,S16890,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1372,S08911,Aşk & Romantizm,,True
+S1373,S15514,İnanç & Maneviyat,Toplum & Sitem,True
+S1374,S13846,Yaşam & Felsefe,Doğa,False
+S1375,S15554,İnanç & Maneviyat,,True
+S1376,S08328,Toplum & Sitem,Hüzün & Ayrılık,True
+S1377,S10191,İnanç & Maneviyat,,True
+S1378,S11699,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1379,S08623,Aşk & Romantizm,,True
+S1380,S16413,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1381,S11934,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1382,S15529,İnanç & Maneviyat,,True
+S1383,S02456,Yaşam & Felsefe,Doğa,True
+S1384,S08608,Aşk & Romantizm,,True
+S1385,S08669,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1386,S15520,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1387,S13684,Aşk & Romantizm,Yaşam & Felsefe,True
+S1388,S08932,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1389,S08587,Yaşam & Felsefe,,True
+S1390,S08592,Aşk & Romantizm,,True
+S1391,S14366,Aile & Çocuk,,True
+S1392,S10944,Toplum & Sitem,Hüzün & Ayrılık,False
+S1393,S17504,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1394,S11695,Doğa,Yaşam & Felsefe,True
+S1395,S15509,İnanç & Maneviyat,Toplum & Sitem,True
+S1396,S15492,İnanç & Maneviyat,Aşk & Romantizm,True
+S1397,S17297,Aşk & Romantizm,Yaşam & Felsefe,True
+S1398,S16426,Aşk & Romantizm,,True
+S1399,S08755,Hüzün & Ayrılık,Vatan & Tarih,True
+S1400,S08605,Vatan & Tarih,Doğa,True
+S1401,S09502,Yaşam & Felsefe,,True
+S1402,S08515,Aşk & Romantizm,,True
+S1403,S08641,Aşk & Romantizm,,True
+S1404,S08537,Yaşam & Felsefe,İnanç & Maneviyat,True
+S1405,S09606,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1406,S12778,Doğa,Aşk & Romantizm,True
+S1407,S10805,Hüzün & Ayrılık,Doğa,True
+S1408,S08483,Aşk & Romantizm,,True
+S1409,S09554,Yaşam & Felsefe,İnanç & Maneviyat,True
+S1410,S08499,Aşk & Romantizm,,True
+S1411,S10816,Yaşam & Felsefe,,True
+S1412,S08708,Aşk & Romantizm,,True
+S1413,S16445,Toplum & Sitem,Yaşam & Felsefe,True
+S1414,S08443,Doğa,Şehir & Mekân,True
+S1415,S00862,Aşk & Romantizm,,True
+S1416,S09510,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1417,S08523,Aşk & Romantizm,,True
+S1418,S12776,Aile & Çocuk,Doğa,True
+S1419,S08702,Aşk & Romantizm,,True
+S1420,S08823,Aşk & Romantizm,,True
+S1421,S08851,Şehir & Mekân,Hüzün & Ayrılık,True
+S1422,S09531,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1423,S01765,Hüzün & Ayrılık,Toplum & Sitem,True
+S1424,S07402,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1425,S08754,Hüzün & Ayrılık,Vatan & Tarih,True
+S1426,S08830,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1427,S07407,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1428,S08726,Aşk & Romantizm,,True
+S1429,S16418,Yaşam & Felsefe,,True
+S1430,S10937,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1431,S09519,Yaşam & Felsefe,İnanç & Maneviyat,True
+S1432,S08602,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1433,S08572,Aşk & Romantizm,,True
+S1434,S08920,Aşk & Romantizm,,True
+S1435,S08685,Aşk & Romantizm,,True
+S1436,S08643,Şehir & Mekân,Aşk & Romantizm,True
+S1437,S00865,Toplum & Sitem,Vatan & Tarih,True
+S1438,S08764,Aşk & Romantizm,,True
+S1439,S07762,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1440,S08461,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1441,S09568,Aşk & Romantizm,Yaşam & Felsefe,True
+S1442,S09550,Yaşam & Felsefe,İnanç & Maneviyat,True
+S1443,S08889,Yaşam & Felsefe,Toplum & Sitem,True
+S1444,S08739,Aşk & Romantizm,,True
+S1445,S01759,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1446,S00902,Toplum & Sitem,,True
+S1447,S09544,Aşk & Romantizm,,True
+S1448,S00806,Toplum & Sitem,,True
+S1449,S09507,Yaşam & Felsefe,Toplum & Sitem,True
+S1450,S02254,Toplum & Sitem,İnanç & Maneviyat,True
+S1451,S06684,Aşk & Romantizm,,True
+S1452,S02359,Toplum & Sitem,,True
+S1453,S07775,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1454,S07401,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1455,S08552,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1456,S10623,Doğa,Hüzün & Ayrılık,True
+S1457,S09583,Yaşam & Felsefe,Aşk & Romantizm,True
+S1458,S08607,Aşk & Romantizm,,True
+S1459,S10613,Yaşam & Felsefe,Doğa,True
+S1460,S15505,İnanç & Maneviyat,,True
+S1461,S08479,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1462,S00830,Toplum & Sitem,,True
+S1463,S00779,Toplum & Sitem,Hüzün & Ayrılık,True
+S1464,S10801,Toplum & Sitem,Yaşam & Felsefe,True
+S1465,S09559,İnanç & Maneviyat,,True
+S1466,S08451,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1467,S06685,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1468,S01740,Hüzün & Ayrılık,Toplum & Sitem,False
+S1469,S08723,Aşk & Romantizm,İnanç & Maneviyat,True
+S1470,S01775,Hüzün & Ayrılık,Toplum & Sitem,False
+S1471,S08751,Aşk & Romantizm,,True
+S1472,S09573,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1473,S08838,Aşk & Romantizm,,True
+S1474,S05661,Toplum & Sitem,Yaşam & Felsefe,True
+S1475,S08679,Aşk & Romantizm,,True
+S1476,S02431,Aşk & Romantizm,Şehir & Mekân,True
+S1477,S09506,Aşk & Romantizm,Yaşam & Felsefe,False
+S1478,S13658,Yaşam & Felsefe,Aşk & Romantizm,True
+S1479,S08414,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1480,S18621,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1481,S08775,Aşk & Romantizm,,True
+S1482,S02327,Aşk & Romantizm,Aile & Çocuk,True
+S1483,S08955,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1484,S01760,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1485,S00932,Yaşam & Felsefe,Doğa,True
+S1486,S08689,Aşk & Romantizm,,True
+S1487,S07411,Yaşam & Felsefe,,True
+S1488,S08662,Aşk & Romantizm,,True
+S1489,S10184,Toplum & Sitem,İnanç & Maneviyat,True
+S1490,S08525,Aşk & Romantizm,,True
+S1491,S15551,İnanç & Maneviyat,Yaşam & Felsefe,True
+S1492,S09511,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1493,S09516,Aşk & Romantizm,Aile & Çocuk,True
+S1494,S15549,İnanç & Maneviyat,Toplum & Sitem,True
+S1495,S09601,Aşk & Romantizm,İnanç & Maneviyat,True
+S1496,S01764,Toplum & Sitem,Hüzün & Ayrılık,True
+S1497,S00800,Aşk & Romantizm,Doğa,True
+S1498,S08735,Aşk & Romantizm,,True
+S1499,S08467,Aşk & Romantizm,,True
+S1500,S16447,Toplum & Sitem,Şehir & Mekân,True
+S1501,S16873,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1502,S17957,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1503,S15528,İnanç & Maneviyat,Toplum & Sitem,True
+S1504,S00858,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1505,S15501,İnanç & Maneviyat,,True
+S1506,S08857,Vatan & Tarih,Toplum & Sitem,True
+S1507,S08524,Aşk & Romantizm,,True
+S1508,S15507,İnanç & Maneviyat,,True
+S1509,S08736,Doğa,Aşk & Romantizm,True
+S1510,S02275,Toplum & Sitem,Vatan & Tarih,True
+S1511,S00778,Yaşam & Felsefe,Toplum & Sitem,True
+S1512,S02454,Vatan & Tarih,,True
+S1513,S08560,Aşk & Romantizm,,True
+S1514,S06693,Aşk & Romantizm,,True
+S1515,S13853,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1516,S00937,Yaşam & Felsefe,,True
+S1517,S08800,Aşk & Romantizm,,True
+S1518,S00785,Toplum & Sitem,Hüzün & Ayrılık,True
+S1519,S08606,Doğa,Aşk & Romantizm,True
+S1520,S17342,Yaşam & Felsefe,Toplum & Sitem,True
+S1521,S10615,Toplum & Sitem,,True
+S1522,S08791,Aşk & Romantizm,,True
+S1523,S12779,Doğa,Şehir & Mekân,True
+S1524,S08522,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1525,S17503,Aşk & Romantizm,,True
+S1526,S08646,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1527,S08917,Aşk & Romantizm,,True
+S1528,S01745,Hüzün & Ayrılık,Şehir & Mekân,True
+S1529,S08935,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1530,S08659,Aşk & Romantizm,,True
+S1531,S16896,Hüzün & Ayrılık,Aile & Çocuk,True
+S1532,S08469,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1533,S09579,Toplum & Sitem,,True
+S1534,S08433,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1535,S08816,Aşk & Romantizm,,True
+S1536,S08707,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1537,S02295,Toplum & Sitem,İnanç & Maneviyat,True
+S1538,S00786,Toplum & Sitem,,True
+S1539,S15475,İnanç & Maneviyat,,True
+S1540,S08418,Aşk & Romantizm,,True
+S1541,S10806,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1542,S02339,Yaşam & Felsefe,,True
+S1543,S08915,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1544,S10903,Yaşam & Felsefe,,True
+S1545,S06691,Doğa,Yaşam & Felsefe,True
+S1546,S08765,Aşk & Romantizm,,True
+S1547,S16415,Hüzün & Ayrılık,Aile & Çocuk,True
+S1548,S17479,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1549,S05668,Toplum & Sitem,Yaşam & Felsefe,True
+S1550,S08729,Aşk & Romantizm,,True
+S1551,S15470,İnanç & Maneviyat,,True
+S1552,S00898,Aşk & Romantizm,Hüzün & Ayrılık,True
+S1553,S08831,Aşk & Romantizm,,True
+S1554,S10178,Toplum & Sitem,İnanç & Maneviyat,True
+S1555,S15534,İnanç & Maneviyat,,True
+S1556,S00854,Toplum & Sitem,,True
+S1557,S16877,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1558,S05653,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1559,S10934,Hüzün & Ayrılık,Yaşam & Felsefe,True
+S1560,S08425,Yaşam & Felsefe,Toplum & Sitem,True
+S1561,S00889,Yaşam & Felsefe,Hüzün & Ayrılık,True
+S1562,S09537,Hüzün & Ayrılık,Aşk & Romantizm,True
+S1563,S09592,Yaşam & Felsefe,İnanç & Maneviyat,True
+S1564,S10185,Toplum & Sitem,İnanç & Maneviyat,True
+S1565,S13849,Doğa,Yaşam & Felsefe,True
+S1566,S08820,Aşk & Romantizm,,True
+S1567,S16459,Hüzün & Ayrılık,Aile & Çocuk,True
+S1568,S10181,Toplum & Sitem,İnanç & Maneviyat,True

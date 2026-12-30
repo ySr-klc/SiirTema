@@ -1,0 +1,29 @@
+﻿# Raw poem corpora & any file potentially containing copyrighted poem texts
+*siirler_temiz*
+*etiketler_api*
+*OUTPUT_CSV*
+*.html
+*.xlsx
+veri/cevap_yedek/birlesik*
+veri/cevap_yedek/neon*
+veri/cevap_yedek/tur1*
+veri/hakem_claude/
+hydrogen_test/
+
+# Large model weights (host via Hugging Face Hub or GitHub Releases >100 MB)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Secrets & environment
+.env
+.hf_token*
+*secret*
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

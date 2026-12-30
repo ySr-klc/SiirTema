@@ -1,0 +1,1 @@
+{"lora": {"lora_alpha": 32, "lora_dropout": 0.05, "r": 16, "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]}, "model": {"epoch": 2, "etkin_batch": 16, "hf": "BILGEM-AI/Bilge-9B-base", "ikinci": 0.3, "lr": 0.0001, "yontem": "qlora"}, "n": [12281, 3076], "seed": 42, "test": 4927723384749777754, "train": 12606633115709048358}

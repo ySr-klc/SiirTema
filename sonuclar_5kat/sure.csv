@@ -1,0 +1,4 @@
+﻿model,tur,gpu,toplam_dk,tur_basina_dk,tahmin_ms,not_
+tfidf,5,CPU,5.7,1.1400000000000001,,
+berturk-iki,5,NVIDIA L4,16.8,3.3600000000000003,2.0,
+bilge-9b-iki,5,"NVIDIA A100-SXM4-40GB, NVIDIA L4",284.7,56.94,60.86,

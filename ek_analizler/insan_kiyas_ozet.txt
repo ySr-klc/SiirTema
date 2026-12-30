@@ -1,0 +1,291 @@
+==========================================================================================
+5 KATLI MODEL SONUÇLARI vs İNSAN (GOLD) VE LLM ETİKETLERİ — DOĞRULAMA & ANALİZ
+==========================================================================================
+Kapsam: 15381 şiir, 439 şair | scipy: yok (dahili rank testi)
+[OK] 15 olasilik.npz dosyası katlar.csv ve tahminler.csv ile %100 birebir eşleşti.
+
+--- 1. Genel 5 Katlı Skorlar (Hydrogen etiketine göre, doğrulama) ---
+  tfidf        : Doğruluk=0.624 | Macro-F1=0.572 | Üç cevap (hedef 0.85): tek=%37.5, iki=%26.9, susma=%35.5
+  berturk-iki  : Doğruluk=0.708 | Macro-F1=0.687 | Üç cevap (hedef 0.85): tek=%57.1, iki=%36.8, susma=%6.1
+  bilge-9b-iki : Doğruluk=0.775 | Macro-F1=0.755 | Üç cevap (hedef 0.85): tek=%79.7, iki=%17.7, susma=%2.6
+    (Bilge 9B kat eşikleri: tur1:t1=0.578/t2=0.678, tur2:t1=0.568/t2=0.673, tur3:t1=0.580/t2=0.672, tur4:t1=0.580/t2=0.687, tur5:t1=0.590/t2=0.663)
+
+--- 2. Gold Veri Kapsam Kontrolü ---
+gold_A: 336 satır / 336 etiketli (15.381 kapsamda: 336)
+gold_B: 103 satır / 102 etiketli (15.381 kapsamda: 103)
+Ortak A∩B (etiketli): 103 satır içinde 102 kapsamda ve ikisi de etiketli
+Ortak 102 şiir dağılımı:
+  split: {'test': 102}
+  kat:   {1: 17, 2: 16, 3: 30, 4: 22, 5: 17}
+  kolay (eski==yeni Hydrogen): 62 | zor: 40
+  çeviri: 17 | kırpık: 9
+  Neon kaydı olan: 102 | Claude kaydı olan: 102
+
+--- 3. İnsan–İnsan (A–B) Uyumu (Doğrulama: özet %55, kappa 0.50, örtüşme %72) ---
+  Tüm ortak (n=102): ana tema aynı = %53.9 | kappa(10 sınıf) = 0.486 | ikinci temalarla örtüşme (Hiçbiri hariç) = %67.6 | (Hiçbiri dahil) = %71.6
+  İkisi de 9 temada (n=86): ana tema aynı = %59.3 | kappa(9 sınıf) = 0.539 | örtüşme = %80.2
+  A kararsız=13, A Hiçbiri=8, B kararsız=1, B Hiçbiri=12
+  En az bir insan kararsız veya 'Hiçbiri' (ortak 100): 24 şiir
+  A'nın tümü (n=336): kararsız=50, Hiçbiri=34, kararsız veya Hiçbiri=71
+  B'nin tümü (n=102): kararsız=1, Hiçbiri=12, kararsız veya Hiçbiri=12
+
+--- 4a. Ortak 100 Şiir — A'ya Uyum (Katı + 9-tema Macro-F1 + Ek Bilgi) ---
+Kaynak         |    n |   Tüm%       [%95] |   n9 | 9Tema% |     Macro-F1 [%95] |  Kappa | Esnek9% | Puanlı9
+------------------------------------------------------------------------------------------------------------
+Hydrogen       |  102 |  56.9% [47.1-66.7] |   94 |  61.7% | 0.628 [0.513-0.706] |  0.562 |   75.5% |   0.686
+Neon           |  102 |  51.0% [41.2-59.8] |   94 |  55.3% | 0.565 [0.445-0.653] |  0.491 |   71.3% |   0.633
+Claude         |  102 |  57.8% [48.0-67.6] |   94 |  62.8% | 0.621 [0.489-0.716] |  0.572 |   73.4% |   0.681
+TF-IDF         |  102 |  45.1% [35.3-54.9] |   94 |  48.9% | 0.482 [0.354-0.568] |  0.415 |   61.7% |   0.553
+BERTurk        |  102 |  55.9% [46.1-64.7] |   94 |  60.6% | 0.613 [0.495-0.698] |  0.553 |   70.2% |   0.654
+Bilge 9B       |  102 |  54.9% [45.1-63.7] |   94 |  59.6% | 0.602 [0.486-0.690] |  0.538 |   69.1% |   0.644
+
+--- 4b. Ortak 100 Şiir — B'ye Uyum (Katı + 9-tema Macro-F1 + Ek Bilgi) ---
+Kaynak         |    n |   Tüm%       [%95] |   n9 | 9Tema% |     Macro-F1 [%95] |  Kappa | Esnek9% | Puanlı9
+------------------------------------------------------------------------------------------------------------
+Hydrogen       |  102 |  48.0% [38.2-57.8] |   90 |  54.4% | 0.542 [0.418-0.641] |  0.484 |   67.8% |   0.611
+Neon           |  102 |  46.1% [36.3-55.9] |   90 |  52.2% | 0.518 [0.405-0.615] |  0.459 |   65.6% |   0.589
+Claude         |  102 |  46.1% [37.2-55.9] |   90 |  52.2% | 0.495 [0.380-0.600] |  0.456 |   68.9% |   0.606
+TF-IDF         |  102 |  35.3% [26.4-44.1] |   90 |  40.0% | 0.397 [0.286-0.481] |  0.319 |   54.4% |   0.472
+BERTurk        |  102 |  40.2% [31.4-50.0] |   90 |  45.6% | 0.457 [0.342-0.549] |  0.383 |   62.2% |   0.539
+Bilge 9B       |  102 |  41.2% [32.4-51.0] |   90 |  46.7% | 0.462 [0.342-0.564] |  0.394 |   64.4% |   0.556
+
+--- 4c. Ek Bilgi: Ortak 100 Şiirde A veya B'den EN AZ BİRİYLE ana tema uyumu ---
+  Hydrogen     (n=102): %69.6
+  Neon         (n=102): %64.7
+  Claude       (n=102): %68.6
+  TF-IDF       (n=102): %55.9
+  BERTurk      (n=102): %64.7
+  Bilge 9B     (n=102): %64.7
+
+--- 4d. Net Çekirdek (A == B ve 9 temada, n=51) — A=B Etiketine Uyum ---
+Kaynak         |    n |   Tüm%       [%95] |   n9 | 9Tema% |     Macro-F1 [%95] |  Kappa | Esnek9% | Puanlı9
+------------------------------------------------------------------------------------------------------------
+Hydrogen       |   51 |  70.6% [58.8-82.4] |   51 |  70.6% | 0.704 [0.556-0.810] |  0.664 |   76.5% |   0.735
+Neon           |   51 |  64.7% [51.0-78.4] |   51 |  64.7% | 0.647 [0.490-0.760] |  0.599 |   72.5% |   0.686
+Claude         |   51 |  70.6% [56.9-82.4] |   51 |  70.6% | 0.662 [0.495-0.786] |  0.664 |   72.5% |   0.716
+TF-IDF         |   51 |  49.0% [35.3-62.7] |   51 |  49.0% | 0.468 [0.313-0.582] |  0.421 |   54.9% |   0.520
+BERTurk        |   51 |  62.7% [49.0-74.5] |   51 |  62.7% | 0.606 [0.449-0.727] |  0.576 |   70.6% |   0.667
+Bilge 9B       |   51 |  62.7% [49.0-74.6] |   51 |  62.7% | 0.593 [0.431-0.696] |  0.574 |   68.6% |   0.657
+
+--- 4e. A'nın Tüm Şiirleri (n=336) — A'ya Uyum ---
+Kaynak         |    n |   Tüm%       [%95] |   n9 | 9Tema% |     Macro-F1 [%95] |  Kappa | Esnek9% | Puanlı9
+------------------------------------------------------------------------------------------------------------
+Hydrogen       |  336 |  57.1% [52.4-62.5] |  302 |  63.6% | 0.649 [0.591-0.698] |  0.586 |   74.2% |   0.689
+Neon           |  336 |  54.2% [49.1-59.5] |  302 |  60.3% | 0.612 [0.552-0.664] |  0.548 |   70.5% |   0.654
+Claude         |  336 |  53.6% [48.5-58.9] |  302 |  59.6% | 0.599 [0.539-0.650] |  0.539 |   69.2% |   0.644
+TF-IDF         |  336 |  41.7% [36.6-46.7] |  302 |  46.4% | 0.471 [0.408-0.525] |  0.389 |   56.6% |   0.515
+BERTurk        |  336 |  50.3% [44.9-55.4] |  302 |  56.0% | 0.566 [0.510-0.613] |  0.500 |   65.2% |   0.606
+Bilge 9B       |  336 |  54.2% [48.8-59.2] |  302 |  60.3% | 0.618 [0.557-0.670] |  0.548 |   68.5% |   0.644
+
+--- 4e-2. Eşleştirilmiş Bootstrap Farkları — A 9-Tema Alt Kümesi (n=302, 1000 tekrar, %95 GA) ---
+  Bilge 9B - BERTurk : Macro-F1 +0.052 [+0.007, +0.101] | Uyum +4.3 puan [-0.7, +9.3]
+  Bilge 9B - TF-IDF  : Macro-F1 +0.147 [+0.088, +0.210] | Uyum +13.9 puan [+7.9, +19.9]
+  Hydrogen - Bilge 9B: Macro-F1 +0.031 [-0.016, +0.085] | Uyum +3.3 puan [-1.7, +8.9]
+
+--- 4e-3. A Etiketleme Kalite ve Süre Kontrolü (336 şiir: ilk 168 vs yeni 168) ---
+  Tema dağılımı (336 şiir):
+    Aile & Çocuk          :  22
+    Aşk & Romantizm       :  44
+    Doğa                  :  33
+    Hüzün & Ayrılık       :  47
+    Toplum & Sitem        :  36
+    Vatan & Tarih         :  24
+    Yaşam & Felsefe       :  41
+    İnanç & Maneviyat     :  23
+    Şehir & Mekân         :  32
+    Hiçbiri / belirsiz    :  34
+  21 Aralık dosyasındaki 168 etiketten değişen: 0 şiir
+  ilk_168  (n=168): Hiçbiri=%6.5 (11) | kararsız=%14.3 (24) | 2.tema=%39.3 (66) | Hyd uyum=%57.1 | Bilge uyum=%52.4
+    süre (n_aralık=141, <=600sn, toplu hariç): medyan=71.7 sn | ort=95.4 sn | <10 sn=1
+  yeni_168 (n=168): Hiçbiri=%13.7 (23) | kararsız=%15.5 (26) | 2.tema=%17.9 (30) | Hyd uyum=%57.1 | Bilge uyum=%56.0
+    süre (n_aralık=151, <=600sn, toplu hariç): medyan=68.2 sn | ort=115.9 sn | <10 sn=1
+
+--- 4f. B'nin Tüm Şiirleri (n=102) — B'ye Uyum ---
+Kaynak         |    n |   Tüm%       [%95] |   n9 | 9Tema% |     Macro-F1 [%95] |  Kappa | Esnek9% | Puanlı9
+------------------------------------------------------------------------------------------------------------
+Hydrogen       |  102 |  48.0% [38.2-57.8] |   90 |  54.4% | 0.542 [0.418-0.641] |  0.484 |   67.8% |   0.611
+Neon           |  102 |  46.1% [36.3-55.9] |   90 |  52.2% | 0.518 [0.405-0.615] |  0.459 |   65.6% |   0.589
+Claude         |  102 |  46.1% [37.2-55.9] |   90 |  52.2% | 0.495 [0.380-0.600] |  0.456 |   68.9% |   0.606
+TF-IDF         |  102 |  35.3% [26.4-44.1] |   90 |  40.0% | 0.397 [0.286-0.481] |  0.319 |   54.4% |   0.472
+BERTurk        |  102 |  40.2% [31.4-50.0] |   90 |  45.6% | 0.457 [0.342-0.549] |  0.383 |   62.2% |   0.539
+Bilge 9B       |  102 |  41.2% [32.4-51.0] |   90 |  46.7% | 0.462 [0.342-0.564] |  0.394 |   64.4% |   0.556
+
+[Kontrol] 3 LLM ortak 100'de (n=102) tamamen hemfikir: %69.6 | İnsan kararsız/Hiçbiri (n=24) içinde tamamen hemfikir: %83.3
+
+--- 4g. Bağlam: Gold Şiirlerde Modellerin Hydrogen Etiketine Uyumu ---
+  Ortak 102   : tfidf=%52.9 | berturk-iki=%59.8 | bilge-9b-iki=%63.7
+  A tüm 336   : tfidf=%53.6 | berturk-iki=%68.8 | bilge-9b-iki=%70.5
+  B tüm 102   : tfidf=%52.9 | berturk-iki=%59.8 | bilge-9b-iki=%63.7
+
+==========================================================================================
+5. ÜÇ CEVAPLI SİSTEM ('TEK TEMA / İKİ TEMA / EMİN DEĞİLİM') vs İNSAN KARARSIZLIĞI
+==========================================================================================
+
+--- 5a. tfidf — A'nın tüm şiirleri (n=336) ---
+Karar         |   n (    %) | A ana% | A 2sec% | A kararsız% | A Hiçbiri% | A bel/hiç% | A 2.tema%
+Tek tema      | 106 (31.5%) |  55.7% |   79.2% |        8.5% |       7.5% |      13.2% |     26.4%
+İki tema      |  98 (29.2%) |  43.9% |   73.5% |       18.4% |      11.2% |      22.4% |     26.5%
+Emin değilim  | 132 (39.3%) |  28.8% |   47.0% |       17.4% |      11.4% |      26.5% |     31.8%
+
+--- 5b. tfidf — B'nin tüm şiirleri (n=102) ---
+Karar         |   n (    %) | B ana% | B 2sec% | B kararsız% | B Hiçbiri% | B bel/hiç% | B 2.tema%
+Tek tema      |  33 (32.4%) |  57.6% |   81.8% |        0.0% |       6.1% |       6.1% |     36.4%
+İki tema      |  35 (34.3%) |  31.4% |   65.7% |        2.9% |      11.4% |      11.4% |     40.0%
+Emin değilim  |  34 (33.3%) |  17.6% |   35.3% |        0.0% |      17.6% |      17.6% |     38.2%
+
+--- 5c. tfidf — Ortak 102 Şiir (A∩B) ---
+Karar         |   n (    %) |  A!=B% | EnAz1Bel/Hiç% | A ana% | B ana% |  A=B çek.(n) |  Hyd%
+Tek tema      |  33 (32.4%) |  39.4% |         15.2% |  57.6% |  57.6% |   73.7% (19) | 75.8%
+İki tema      |  35 (34.3%) |  42.9% |         25.7% |  42.9% |  31.4% |   38.9% (18) | 45.7%
+Emin değilim  |  34 (33.3%) |  55.9% |         29.4% |  35.3% |  17.6% |   28.6% (14) | 38.2%
+
+--- 5a. berturk-iki — A'nın tüm şiirleri (n=336) ---
+Karar         |   n (    %) | A ana% | A 2sec% | A kararsız% | A Hiçbiri% | A bel/hiç% | A 2.tema%
+Tek tema      | 174 (51.8%) |  61.5% |   77.6% |       10.9% |       8.0% |      15.5% |     25.9%
+İki tema      | 137 (40.8%) |  41.6% |   70.8% |       19.0% |      11.7% |      27.0% |     29.9%
+Emin değilim  |  25 ( 7.4%) |  20.0% |   32.0% |       20.0% |      16.0% |      28.0% |     40.0%
+
+--- 5b. berturk-iki — B'nin tüm şiirleri (n=102) ---
+Karar         |   n (    %) | B ana% | B 2sec% | B kararsız% | B Hiçbiri% | B bel/hiç% | B 2.tema%
+Tek tema      |  56 (54.9%) |  44.6% |   58.9% |        0.0% |      16.1% |      16.1% |     35.7%
+İki tema      |  39 (38.2%) |  35.9% |   71.8% |        2.6% |       5.1% |       5.1% |     41.0%
+Emin değilim  |   7 ( 6.9%) |  28.6% |   71.4% |        0.0% |      14.3% |      14.3% |     42.9%
+
+--- 5c. berturk-iki — Ortak 102 Şiir (A∩B) ---
+Karar         |   n (    %) |  A!=B% | EnAz1Bel/Hiç% | A ana% | B ana% |  A=B çek.(n) |  Hyd%
+Tek tema      |  56 (54.9%) |  46.4% |         26.8% |  64.3% |  44.6% |   77.8% (27) | 73.2%
+İki tema      |  39 (38.2%) |  41.0% |         15.4% |  51.3% |  35.9% |   50.0% (22) | 43.6%
+Emin değilim  |   7 ( 6.9%) |  71.4% |         42.9% |  14.3% |  28.6% |    0.0% ( 2) | 42.9%
+
+--- 5a. bilge-9b-iki — A'nın tüm şiirleri (n=336) ---
+Karar         |   n (    %) | A ana% | A 2sec% | A kararsız% | A Hiçbiri% | A bel/hiç% | A 2.tema%
+Tek tema      | 257 (76.5%) |  60.3% |   77.8% |       12.5% |       9.3% |      17.9% |     27.6%
+İki tema      |  71 (21.1%) |  35.2% |   66.2% |       22.5% |      11.3% |      29.6% |     31.0%
+Emin değilim  |   8 ( 2.4%) |  25.0% |   25.0% |       25.0% |      25.0% |      50.0% |     37.5%
+
+--- 5b. bilge-9b-iki — B'nin tüm şiirleri (n=102) ---
+Karar         |   n (    %) | B ana% | B 2sec% | B kararsız% | B Hiçbiri% | B bel/hiç% | B 2.tema%
+Tek tema      |  78 (76.5%) |  47.4% |   69.2% |        1.3% |      12.8% |      12.8% |     41.0%
+İki tema      |  22 (21.6%) |  18.2% |   45.5% |        0.0% |       9.1% |       9.1% |     27.3%
+Emin değilim  |   2 ( 2.0%) |  50.0% |   50.0% |        0.0% |       0.0% |       0.0% |     50.0%
+
+--- 5c. bilge-9b-iki — Ortak 102 Şiir (A∩B) ---
+Karar         |   n (    %) |  A!=B% | EnAz1Bel/Hiç% | A ana% | B ana% |  A=B çek.(n) |  Hyd%
+Tek tema      |  78 (76.5%) |  41.0% |         24.4% |  59.0% |  47.4% |   69.0% (42) | 73.1%
+İki tema      |  22 (21.6%) |  59.1% |         18.2% |  45.5% |  18.2% |   33.3% ( 9) | 31.8%
+Emin değilim  |   2 ( 2.0%) | 100.0% |         50.0% |   0.0% |  50.0% |    -    ( 0) | 50.0%
+
+--- 6. Sürekli Güven ve Entropi Analizi (Bilge 9B ağırlıklı + diğer modeller) ---
+
+Model: bilge-9b-iki
+  [Ortak 100: A==B (0) vs A!=B (1)]  (grup 0 n=55, grup 1 n=47)
+    p1     : g0 ort=0.787 (med 0.823) | g1 ort=0.707 (med 0.665) | AUROC=0.611 | p=0.0549
+    p12    : g0 ort=0.934 (med 0.969) | g1 ort=0.901 (med 0.927) | AUROC=0.586 | p=0.1361
+    entropi: g0 ort=0.606 (med 0.585) | g1 ort=0.763 (med 0.763) | AUROC=0.609 | p=0.0592
+  [Ortak 100: Her ikisi emin&9tema (0) vs En az 1 kararsız/Hiçbiri (1)]  (grup 0 n=78, grup 1 n=24)
+    p1     : g0 ort=0.748 (med 0.753) | g1 ort=0.758 (med 0.817) | AUROC=0.483 | p=0.8099
+    p12    : g0 ort=0.924 (med 0.959) | g1 ort=0.904 (med 0.954) | AUROC=0.540 | p=0.5620
+    entropi: g0 ort=0.670 (med 0.735) | g1 ort=0.704 (med 0.603) | AUROC=0.520 | p=0.7674
+  [Ortak 100: A!=B (1) [ikisi de 9 temada]]  (grup 0 n=51, grup 1 n=35)
+    p1     : g0 ort=0.782 (med 0.794) | g1 ort=0.691 (med 0.645) | AUROC=0.629 | p=0.0432
+    p12    : g0 ort=0.934 (med 0.969) | g1 ort=0.904 (med 0.922) | AUROC=0.575 | p=0.2424
+    entropi: g0 ort=0.613 (med 0.613) | g1 ort=0.775 (med 0.777) | AUROC=0.622 | p=0.0565
+  [A tüm 168: A emin&9tema (0) vs A kararsız/Hiçbiri (1)]  (grup 0 n=265, grup 1 n=71)
+    p1     : g0 ort=0.764 (med 0.799) | g1 ort=0.688 (med 0.656) | AUROC=0.607 | p=0.0055
+    p12    : g0 ort=0.925 (med 0.963) | g1 ort=0.882 (med 0.921) | AUROC=0.620 | p=0.0018
+    entropi: g0 ort=0.657 (med 0.625) | g1 ort=0.833 (med 0.932) | AUROC=0.619 | p=0.0021
+  [B tüm 102: B emin&9tema (0) vs B kararsız/Hiçbiri (1)]  (grup 0 n=90, grup 1 n=12)
+    p1     : g0 ort=0.743 (med 0.753) | g1 ort=0.801 (med 0.864) | AUROC=0.416 | p=0.3472
+    p12    : g0 ort=0.918 (med 0.950) | g1 ort=0.931 (med 0.970) | AUROC=0.456 | p=0.6218
+    entropi: g0 ort=0.689 (med 0.735) | g1 ort=0.596 (med 0.491) | AUROC=0.440 | p=0.5029
+
+Model: berturk-iki
+  [Ortak 100: A==B (0) vs A!=B (1)]  (grup 0 n=55, grup 1 n=47)
+    p1     : g0 ort=0.733 (med 0.758) | g1 ort=0.711 (med 0.744) | AUROC=0.538 | p=0.5106
+    p12    : g0 ort=0.907 (med 0.939) | g1 ort=0.879 (med 0.901) | AUROC=0.591 | p=0.1162
+    entropi: g0 ort=0.770 (med 0.789) | g1 ort=0.838 (med 0.822) | AUROC=0.550 | p=0.3865
+  [Ortak 100: Her ikisi emin&9tema (0) vs En az 1 kararsız/Hiçbiri (1)]  (grup 0 n=78, grup 1 n=24)
+    p1     : g0 ort=0.728 (med 0.746) | g1 ort=0.704 (med 0.758) | AUROC=0.552 | p=0.4465
+    p12    : g0 ort=0.897 (med 0.930) | g1 ort=0.882 (med 0.899) | AUROC=0.561 | p=0.3664
+    entropi: g0 ort=0.784 (med 0.805) | g1 ort=0.857 (med 0.822) | AUROC=0.553 | p=0.4325
+  [Ortak 100: A!=B (1) [ikisi de 9 temada]]  (grup 0 n=51, grup 1 n=35)
+    p1     : g0 ort=0.726 (med 0.749) | g1 ort=0.721 (med 0.744) | AUROC=0.508 | p=0.9090
+    p12    : g0 ort=0.905 (med 0.929) | g1 ort=0.890 (med 0.931) | AUROC=0.543 | p=0.4985
+    entropi: g0 ort=0.782 (med 0.804) | g1 ort=0.804 (med 0.806) | AUROC=0.518 | p=0.7852
+  [A tüm 168: A emin&9tema (0) vs A kararsız/Hiçbiri (1)]  (grup 0 n=265, grup 1 n=71)
+    p1     : g0 ort=0.730 (med 0.749) | g1 ort=0.665 (med 0.649) | AUROC=0.604 | p=0.0070
+    p12    : g0 ort=0.896 (med 0.931) | g1 ort=0.867 (med 0.882) | AUROC=0.601 | p=0.0090
+    entropi: g0 ort=0.785 (med 0.804) | g1 ort=0.932 (med 0.959) | AUROC=0.616 | p=0.0028
+  [B tüm 102: B emin&9tema (0) vs B kararsız/Hiçbiri (1)]  (grup 0 n=90, grup 1 n=12)
+    p1     : g0 ort=0.720 (med 0.746) | g1 ort=0.747 (med 0.762) | AUROC=0.477 | p=0.7991
+    p12    : g0 ort=0.894 (med 0.929) | g1 ort=0.892 (med 0.897) | AUROC=0.538 | p=0.6740
+    entropi: g0 ort=0.802 (med 0.813) | g1 ort=0.794 (med 0.820) | AUROC=0.497 | p=0.9793
+
+Model: tfidf
+  [Ortak 100: A==B (0) vs A!=B (1)]  (grup 0 n=55, grup 1 n=47)
+    p1     : g0 ort=0.433 (med 0.430) | g1 ort=0.401 (med 0.356) | AUROC=0.590 | p=0.1210
+    p12    : g0 ort=0.632 (med 0.627) | g1 ort=0.605 (med 0.577) | AUROC=0.561 | p=0.2888
+    entropi: g0 ort=1.622 (med 1.659) | g1 ort=1.681 (med 1.771) | AUROC=0.571 | p=0.2218
+  [Ortak 100: Her ikisi emin&9tema (0) vs En az 1 kararsız/Hiçbiri (1)]  (grup 0 n=78, grup 1 n=24)
+    p1     : g0 ort=0.434 (med 0.405) | g1 ort=0.369 (med 0.337) | AUROC=0.615 | p=0.0891
+    p12    : g0 ort=0.632 (med 0.633) | g1 ort=0.577 (med 0.554) | AUROC=0.613 | p=0.0952
+    entropi: g0 ort=1.616 (med 1.671) | g1 ort=1.757 (med 1.801) | AUROC=0.616 | p=0.0876
+  [Ortak 100: A!=B (1) [ikisi de 9 temada]]  (grup 0 n=51, grup 1 n=35)
+    p1     : g0 ort=0.434 (med 0.432) | g1 ort=0.418 (med 0.371) | AUROC=0.567 | p=0.2955
+    p12    : g0 ort=0.631 (med 0.627) | g1 ort=0.620 (med 0.627) | AUROC=0.529 | p=0.6539
+    entropi: g0 ort=1.622 (med 1.659) | g1 ort=1.640 (med 1.708) | AUROC=0.529 | p=0.6539
+  [A tüm 168: A emin&9tema (0) vs A kararsız/Hiçbiri (1)]  (grup 0 n=265, grup 1 n=71)
+    p1     : g0 ort=0.416 (med 0.381) | g1 ort=0.363 (med 0.338) | AUROC=0.599 | p=0.0103
+    p12    : g0 ort=0.606 (med 0.597) | g1 ort=0.556 (med 0.544) | AUROC=0.606 | p=0.0059
+    entropi: g0 ort=1.669 (med 1.742) | g1 ort=1.786 (med 1.861) | AUROC=0.617 | p=0.0025
+  [B tüm 102: B emin&9tema (0) vs B kararsız/Hiçbiri (1)]  (grup 0 n=90, grup 1 n=12)
+    p1     : g0 ort=0.425 (med 0.394) | g1 ort=0.370 (med 0.328) | AUROC=0.596 | p=0.2824
+    p12    : g0 ort=0.624 (med 0.627) | g1 ort=0.585 (med 0.550) | AUROC=0.582 | p=0.3580
+    entropi: g0 ort=1.636 (med 1.697) | g1 ort=1.749 (med 1.812) | AUROC=0.593 | p=0.3014
+
+--- 7. Neon 'emin değilim' ile Bilge 9B Karar/Güven İlişkisi ---
+Tüm Neon test seti (n=1489): Neon emin=1335, değil=154
+  Bilge Tek tema     (n=1196): Neon emin değil = %7.6 (91/1196)
+  Bilge İki tema     (n= 262): Neon emin değil = %21.0 (55/262)
+  Bilge Emin değilim (n=  31): Neon emin değil = %25.8 (8/31)
+  Bilge p1 (Neon emin vs değil): ort 0.788 vs 0.656 | AUROC=0.702 | p=2.22e-16
+  Bilge entropi (Neon emin vs değil): ort 0.590 vs 0.944 | AUROC=0.743 | p=0.00e+00
+  Bilge-Hydrogen uyumu: Neon eminken %80.1 | Neon emin değilken %50.6
+
+Ortak gold içinde Neon kaydı olan (n=102): Neon emin=89, değil=13
+  Bilge Tek tema     (n= 78): Neon emin değil = %10.3 (8/78)
+  Bilge İki tema     (n= 22): Neon emin değil = %18.2 (4/22)
+  Bilge Emin değilim (n=  2): Neon emin değil = %50.0 (1/2)
+  İnsan anlaşmazlığı (A!=B): Neon eminken %43.8 | Neon emin değilken %61.5
+  En az 1 insan kararsız/Hiçbiri: Neon eminken %18.0 | Neon emin değilken %61.5
+
+--- 8. Bilge 9B'nin Sustuğu (karar=0) ve En Düşük Güvenli 12 Etiketli Gold Şiiri (metin yok) ---
+Etiketli gold şiir (A∪B=336) içinde Bilge 9B sustuğu şiir sayısı: 8
+  [Sustuğu tüm gold şiirler] (* = insan kararsız işaretledi)
+  S08454 | Çıktım Seyreyledim Niğde | A=Aşk & Romantizm    | B=-                  | Hyd=Aşk & Romantizm   | Bilge=Şehir & Mekân(0.30) / Vatan & Tarih(0.27) | karar=Emin değilim
+  S00899 | Deliriyorum Tiremens     | A=Doğa             * | B=-                  | Hyd=Yaşam & Felsefe   | Bilge=Aşk & Romantizm(0.31) / Hüzün & Ayrılık(0.24) | karar=Emin değilim
+  S16416 | Ayna                     | A=Şehir & Mekân      | B=-                  | Hyd=Şehir & Mekân     | Bilge=Şehir & Mekân(0.34) / Yaşam & Felsefe(0.32) | karar=Emin değilim
+  S10796 | Tutsak                   | A=Doğa             * | B=-                  | Hyd=Yaşam & Felsefe   | Bilge=Yaşam & Felsefe(0.35) / Toplum & Sitem(0.29) | karar=Emin değilim
+  S16459 | Kıvılcım Odası           | A=Hiçbiri / belirsiz  | B=-                  | Hyd=Aile & Çocuk      | Bilge=Hüzün & Ayrılık(0.36) / Toplum & Sitem(0.30) | karar=Emin değilim
+  S17488 | Özyaşam Öyküsü           | A=Toplum & Sitem     | B=Şehir & Mekân      | Hyd=Şehir & Mekân     | Bilge=Aile & Çocuk(0.36) / Hüzün & Ayrılık(0.28) | karar=Emin değilim
+  S15370 | Kara Şarkı               | A=Vatan & Tarih      | B=-                  | Hyd=Toplum & Sitem    | Bilge=Vatan & Tarih(0.36) / Yaşam & Felsefe(0.24) | karar=Emin değilim
+  S16461 | Nikriz Karabatak Peşrevi | A=Hiçbiri / belirsiz  | B=Aşk & Romantizm    | Hyd=Aşk & Romantizm   | Bilge=Aşk & Romantizm(0.42) / Yaşam & Felsefe(0.21) | karar=Emin değilim
+  [En düşük p1 değerine sahip 12 gold şiir]
+  S08454 | Çıktım Seyreyledim Niğde | A=Aşk & Romantizm    | B=-                  | Hyd=Aşk & Romantizm   | Bilge=Şehir & Mekân(0.30) / Vatan & Tarih(0.27) | karar=Emin değilim
+  S00899 | Deliriyorum Tiremens     | A=Doğa             * | B=-                  | Hyd=Yaşam & Felsefe   | Bilge=Aşk & Romantizm(0.31) / Hüzün & Ayrılık(0.24) | karar=Emin değilim
+  S16416 | Ayna                     | A=Şehir & Mekân      | B=-                  | Hyd=Şehir & Mekân     | Bilge=Şehir & Mekân(0.34) / Yaşam & Felsefe(0.32) | karar=Emin değilim
+  S10796 | Tutsak                   | A=Doğa             * | B=-                  | Hyd=Yaşam & Felsefe   | Bilge=Yaşam & Felsefe(0.35) / Toplum & Sitem(0.29) | karar=Emin değilim
+  S16459 | Kıvılcım Odası           | A=Hiçbiri / belirsiz  | B=-                  | Hyd=Aile & Çocuk      | Bilge=Hüzün & Ayrılık(0.36) / Toplum & Sitem(0.30) | karar=Emin değilim
+  S17488 | Özyaşam Öyküsü           | A=Toplum & Sitem     | B=Şehir & Mekân      | Hyd=Şehir & Mekân     | Bilge=Aile & Çocuk(0.36) / Hüzün & Ayrılık(0.28) | karar=Emin değilim
+  S15370 | Kara Şarkı               | A=Vatan & Tarih      | B=-                  | Hyd=Toplum & Sitem    | Bilge=Vatan & Tarih(0.36) / Yaşam & Felsefe(0.24) | karar=Emin değilim
+  S08325 | Karda Işıltılar          | A=Aşk & Romantizm  * | B=-                  | Hyd=Yaşam & Felsefe   | Bilge=Yaşam & Felsefe(0.38) / Aşk & Romantizm(0.34) | karar=İki tema
+  S16443 | Güneyli Çıban            | A=Yaşam & Felsefe    | B=-                  | Hyd=Hüzün & Ayrılık   | Bilge=Aşk & Romantizm(0.39) / Toplum & Sitem(0.36) | karar=İki tema
+  S17342 | Her Gün Yeni Doğarız     | A=Toplum & Sitem     | B=Yaşam & Felsefe    | Hyd=Yaşam & Felsefe   | Bilge=Toplum & Sitem(0.39) / Yaşam & Felsefe(0.30) | karar=İki tema
+  S07786 | Yenilmişler İçin 8. Parç | A=Vatan & Tarih      | B=Hiçbiri / belirsiz  | Hyd=Toplum & Sitem    | Bilge=Vatan & Tarih(0.40) / Toplum & Sitem(0.35) | karar=İki tema
+  S10813 | Gece Sisi Kaplamış Tepel | A=Şehir & Mekân      | B=-                  | Hyd=Aşk & Romantizm   | Bilge=Aşk & Romantizm(0.40) / Hüzün & Ayrılık(0.39) | karar=İki tema
+
+--- 9. Bilge 9B Kararlarının Ters Çaprazı: İnsan Durumuna Göre ---
+  Ortak: A==B (9 tema)               (n=51): tek=42 (%82.4) | iki= 9 (%17.6) | sus= 0 (% 0.0) | ort p1=0.782
+  Ortak: A!=B (tümü)                 (n=47): tek=32 (%68.1) | iki=13 (%27.7) | sus= 2 (% 4.3) | ort p1=0.707
+  Ortak: İkisi de emin & 9 tema      (n=78): tek=59 (%75.6) | iki=18 (%23.1) | sus= 1 (% 1.3) | ort p1=0.748
+  Ortak: En az 1 kararsız/Hiçbiri    (n=24): tek=19 (%79.2) | iki= 4 (%16.7) | sus= 1 (% 4.2) | ort p1=0.758

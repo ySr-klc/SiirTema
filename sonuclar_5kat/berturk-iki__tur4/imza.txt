@@ -1,0 +1,1 @@
+{"lora": null, "model": {"epoch": 3, "etkin_batch": 16, "hf": "dbmdz/bert-base-turkish-cased", "ikinci": 0.3, "lr": 2e-05, "token": 512, "yontem": "tam"}, "n": [12270, 3075], "seed": 42, "test": 12396705346241489663, "train": 7735215181145040437}

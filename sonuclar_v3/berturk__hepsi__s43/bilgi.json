@@ -1,0 +1,1 @@
+{"imza": "{\"lora\": null, \"model\": {\"epoch\": 3, \"etkin_batch\": 16, \"hf\": \"dbmdz/bert-base-turkish-cased\", \"lr\": 2e-05, \"yontem\": \"tam\"}, \"n\": [12321, 1571, 1489], \"seed\": 43, \"test\": 17078136797510258819, \"token\": 512, \"train\": 13084829769027852519, \"val\": 2774915430635637581, \"yol\": \"hepsi\"}", "dakika": 8.6, "gpu_gb": 4.6, "sirali": true}

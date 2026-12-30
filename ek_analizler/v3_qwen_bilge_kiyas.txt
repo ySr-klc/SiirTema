@@ -1,0 +1,135 @@
+================================================================================================
+SONUCLAR_V3: BILGE-9B-IKI vs QWEN3-8B-IKI VE DİĞER MODELLER (AYNI A100 / TEK BÖLMELİ DENEY)
+================================================================================================
+Arşiv: siirler-20261222T121734Z-1-001.zip (bellekten okundu, diske açılmadı)
+Veri: val=1571 şiir (42 şair) | test=1489 şiir (43 şair) | val+test=3060 şiir (85 şair)
+[OK] 7 v3 modelinin olasilik.npz dosyaları val_id (1.571) ve test_id (1.489) ile %100 birebir eşleşti.
+
+--- 1. Hız, Bellek, Val ve Test Özeti (sonuclar_v3, oylanmis, s42) ---
+Model               | GPU         | Param(M) | Eğit(M) | Eğ.dk | Top.dk | ms/şiir |  VRAM | Val F1 | TestAcc | Test F1 | Puanlı |  Esnek | İkiTema
+--------------------------------------------------------------------------------------------------------------------------------------------------
+tfidf               | CPU         |        - |       - |     - |    4.3 |       - |  0.0G |  0.561 |   0.643 |   0.560 |  0.718 |  0.792 |   0.454
+berturk-iki         | T4          |        - |       - |     - |    6.8 |       - |  4.6G |  0.680 |   0.712 |   0.652 |  0.787 |  0.863 |   0.604
+bge-m3-lora         | T4          |        - |       - |     - |   21.5 |       - |  4.1G |  0.636 |   0.662 |   0.619 |  0.738 |  0.814 |   0.519
+qwen3-1.7b-iki      | A100-40GB   |     1738 |    17.5 |  22.5 |   23.9 |    16.1 | 38.5G |  0.656 |   0.672 |   0.617 |  0.747 |  0.821 |   0.544
+bilge-emb-lora-iki  | T4          |        - |       - |     - |   28.1 |       - |  6.4G |  0.675 |   0.723 |   0.679 |  0.794 |  0.866 |   0.619
+qwen3-8b-iki        | A100-40GB   |     7612 |    43.7 |  44.2 |   47.7 |    50.5 | 16.5G |  0.729 |   0.771 |   0.723 |  0.834 |  0.898 |   0.666
+bilge-9b-iki        | A100-40GB   |     8489 |    47.2 |  35.0 |   38.2 |    37.7 | 14.4G |  0.753 |   0.776 |   0.721 |  0.842 |  0.908 |   0.702
+[OK] Val ve Test Macro-F1 skorları arşivdeki maliyet.csv ile %100 birebir doğrulandı.
+
+--- 2. Tokenizasyon Verimliliği (test: 1.489 şiir, metin basılmaz) ---
+  Bilge-9B  : ort=143.6 token | medyan=141.0 | %95=271 | max=350
+  Qwen3-8B  : ort=216.5 token | medyan=210.0 | %95=415 | max=510
+  Oran (Qwen3-8B / Bilge-9B): 1.507x  (Bilge %33.6 daha az token üretiyor)
+
+--- 3. Eşleştirilmiş Şair-Düzeyi Bootstrap Macro-F1 Farkları (1000 tekrar, %95 GA) ---
+  bilge-9b-iki - qwen3-8b-iki            [val     ]: +0.024  [-0.002, +0.044]  -> aralık 0'ı içeriyor (kanıtlanmamış)
+  bilge-9b-iki - qwen3-8b-iki            [test    ]: -0.002  [-0.039, +0.023]  -> aralık 0'ı içeriyor (kanıtlanmamış)
+  bilge-9b-iki - qwen3-8b-iki            [val+test]: +0.012  [-0.007, +0.028]  -> aralık 0'ı içeriyor (kanıtlanmamış)
+  bilge-emb-lora-iki - qwen3-1.7b-iki    [test    ]: +0.062  [+0.035, +0.092]  -> aralık 0'ı DIŞARIDA (anlamlı)
+  bilge-emb-lora-iki - bge-m3-lora       [test    ]: +0.060  [+0.023, +0.090]  -> aralık 0'ı DIŞARIDA (anlamlı)
+
+  Ek: test'te Bilge-9B ve Qwen3-8B aynı ana temayı seçme oranı: %82.1
+  Ek: (Bilge-9B + Qwen3-8B)/2 olasılık ortalaması -> val F1=0.777 | test Acc=0.788 | test F1=0.738 | Esnek=0.914
+
+  Ek bilgi — val+test birleşik (n=3.060, eğitim dışı şiirler):
+    bilge-9b-iki       : Acc=0.775 | Macro-F1=0.741 | Puanlı=0.834 | Esnek=0.893 | İkiTema=0.694
+    qwen3-8b-iki       : Acc=0.765 | Macro-F1=0.728 | Puanlı=0.821 | Esnek=0.878 | İkiTema=0.656
+    bilge-emb-lora-iki : Acc=0.713 | Macro-F1=0.678 | Puanlı=0.780 | Esnek=0.847 | İkiTema=0.605
+    berturk-iki        : Acc=0.713 | Macro-F1=0.669 | Puanlı=0.778 | Esnek=0.842 | İkiTema=0.594
+
+--- 4. Gold Kapsamı (test kümesi içinde) ---
+  test içindeki etiketli gold_A: 336 | gold_B: 102 | ortak A∩B: 102 | net çekirdek A==B (9 tema): 51
+
+--- 4a. Ortak 102 Şiir — A'ya Uyum (v3 modelleri) ---
+Kaynak               |   n |   Tüm% |  n9 | 9Tema% | Macro-F1 |  Kappa | Esnek9%
+--------------------------------------------------------------------------------
+Hydrogen             | 102 |  56.9% |  94 |  61.7% |    0.628 |  0.562 |   75.5%
+Neon                 | 102 |  51.0% |  94 |  55.3% |    0.565 |  0.491 |   71.3%
+Claude               | 102 |  57.8% |  94 |  62.8% |    0.621 |  0.572 |   73.4%
+tfidf                | 102 |  46.1% |  94 |  50.0% |    0.501 |  0.427 |   62.8%
+berturk-iki          | 102 |  56.9% |  94 |  61.7% |    0.609 |  0.564 |   73.4%
+bge-m3-lora          | 102 |  56.9% |  94 |  61.7% |    0.631 |  0.564 |   75.5%
+qwen3-1.7b-iki       | 102 |  50.0% |  94 |  54.3% |    0.551 |  0.478 |   66.0%
+bilge-emb-lora-iki   | 102 |  52.0% |  94 |  56.4% |    0.591 |  0.506 |   67.0%
+qwen3-8b-iki         | 102 |  54.9% |  94 |  59.6% |    0.599 |  0.537 |   69.1%
+bilge-9b-iki         | 102 |  53.9% |  94 |  58.5% |    0.596 |  0.526 |   69.1%
+
+--- 4b. Ortak 102 Şiir — B'ye Uyum (v3 modelleri) ---
+Kaynak               |   n |   Tüm% |  n9 | 9Tema% | Macro-F1 |  Kappa | Esnek9%
+--------------------------------------------------------------------------------
+Hydrogen             | 102 |  48.0% |  90 |  54.4% |    0.542 |  0.484 |   67.8%
+Neon                 | 102 |  46.1% |  90 |  52.2% |    0.518 |  0.459 |   65.6%
+Claude               | 102 |  46.1% |  90 |  52.2% |    0.495 |  0.456 |   68.9%
+tfidf                | 102 |  35.3% |  90 |  40.0% |    0.417 |  0.319 |   57.8%
+berturk-iki          | 102 |  44.1% |  90 |  50.0% |    0.504 |  0.434 |   62.2%
+bge-m3-lora          | 102 |  46.1% |  90 |  52.2% |    0.530 |  0.458 |   65.6%
+qwen3-1.7b-iki       | 102 |  40.2% |  90 |  45.6% |    0.462 |  0.381 |   62.2%
+bilge-emb-lora-iki   | 102 |  40.2% |  90 |  45.6% |    0.477 |  0.385 |   62.2%
+qwen3-8b-iki         | 102 |  39.2% |  90 |  44.4% |    0.461 |  0.370 |   62.2%
+bilge-9b-iki         | 102 |  44.1% |  90 |  50.0% |    0.509 |  0.432 |   65.6%
+
+--- 4c. Net Çekirdek A==B (n=51, 9 tema) — A=B Etiketine Uyum ---
+Kaynak               |   n |   Tüm% |  n9 | 9Tema% | Macro-F1 |  Kappa | Esnek9%
+--------------------------------------------------------------------------------
+Hydrogen             |  51 |  70.6% |  51 |  70.6% |    0.704 |  0.664 |   76.5%
+Neon                 |  51 |  64.7% |  51 |  64.7% |    0.647 |  0.599 |   72.5%
+Claude               |  51 |  70.6% |  51 |  70.6% |    0.662 |  0.664 |   72.5%
+tfidf                |  51 |  51.0% |  51 |  51.0% |    0.496 |  0.445 |   56.9%
+berturk-iki          |  51 |  66.7% |  51 |  66.7% |    0.645 |  0.620 |   74.5%
+bge-m3-lora          |  51 |  70.6% |  51 |  70.6% |    0.705 |  0.666 |   78.4%
+qwen3-1.7b-iki       |  51 |  58.8% |  51 |  58.8% |    0.586 |  0.531 |   66.7%
+bilge-emb-lora-iki   |  51 |  58.8% |  51 |  58.8% |    0.587 |  0.534 |   68.6%
+qwen3-8b-iki         |  51 |  60.8% |  51 |  60.8% |    0.589 |  0.551 |   68.6%
+bilge-9b-iki         |  51 |  62.7% |  51 |  62.7% |    0.606 |  0.574 |   68.6%
+
+--- 4d. A'nın test içindeki tüm şiirleri (n=336) — A'ya Uyum ---
+Kaynak               |   n |   Tüm% |  n9 | 9Tema% | Macro-F1 |  Kappa | Esnek9%
+--------------------------------------------------------------------------------
+Hydrogen             | 336 |  57.1% | 302 |  63.6% |    0.649 |  0.586 |   74.2%
+Neon                 | 336 |  54.2% | 302 |  60.3% |    0.612 |  0.548 |   70.5%
+Claude               | 336 |  53.6% | 302 |  59.6% |    0.599 |  0.539 |   69.2%
+tfidf                | 336 |  41.7% | 302 |  46.4% |    0.473 |  0.389 |   55.6%
+berturk-iki          | 336 |  49.7% | 302 |  55.3% |    0.556 |  0.493 |   65.9%
+bge-m3-lora          | 336 |  52.1% | 302 |  57.9% |    0.589 |  0.523 |   67.9%
+qwen3-1.7b-iki       | 336 |  48.8% | 302 |  54.3% |    0.557 |  0.481 |   61.9%
+bilge-emb-lora-iki   | 336 |  51.2% | 302 |  57.0% |    0.588 |  0.511 |   65.9%
+qwen3-8b-iki         | 336 |  53.3% | 302 |  59.3% |    0.600 |  0.536 |   68.9%
+bilge-9b-iki         | 336 |  54.2% | 302 |  60.3% |    0.615 |  0.547 |   68.5%
+
+--- 4e. Eşleştirilmiş Bootstrap Farkları — A 9-Tema Alt Kümesi (n=302, 1000 tekrar, %95 GA) ---
+  bilge-9b-iki - qwen3-8b-iki : Macro-F1 +0.015 [-0.026, +0.054] | Uyum +1.0 puan [-3.0, +5.3]
+  bilge-9b-iki - berturk-iki  : Macro-F1 +0.059 [+0.008, +0.111] | Uyum +5.0 puan [-0.3, +10.3]
+  bilge-9b-iki - tfidf        : Macro-F1 +0.141 [+0.083, +0.206] | Uyum +13.9 puan [+7.9, +19.9]
+
+--- 5. Belirsizlik ve İnsan Anlaşmazlığı Uyumu: bilge-9b-iki vs qwen3-8b-iki ---
+
+Model: bilge-9b-iki
+  Ortak 100: A==B (0) vs A!=B (1)                      | p1     : 0.774 vs 0.728 | AUROC=0.566 | p=0.2538
+  Ortak 100: A==B (0) vs A!=B (1)                      | entropi: 0.630 vs 0.734 | AUROC=0.569 | p=0.2295
+  Ortak 84 (9 tema): A==B (0) vs A!=B (1)              | p1     : 0.766 vs 0.728 | AUROC=0.557 | p=0.3746
+  Ortak 84 (9 tema): A==B (0) vs A!=B (1)              | entropi: 0.641 vs 0.726 | AUROC=0.563 | p=0.3249
+  Ortak 100: ikisi emin (0) vs >=1 kararsız/Hiçbiri (1) | p1     : 0.759 vs 0.734 | AUROC=0.522 | p=0.7434
+  Ortak 100: ikisi emin (0) vs >=1 kararsız/Hiçbiri (1) | entropi: 0.662 vs 0.730 | AUROC=0.541 | p=0.5514
+  A tüm 336: A emin&9tema (0) vs A kararsız/Hiçbiri (1) | p1     : 0.773 vs 0.690 | AUROC=0.612 | p=0.0037
+  A tüm 336: A emin&9tema (0) vs A kararsız/Hiçbiri (1) | entropi: 0.646 vs 0.825 | AUROC=0.622 | p=0.0016
+  Tüm test 1.489: Neon emin (0) vs değil (1)           | p1     : 0.783 vs 0.655 | AUROC=0.697 | p=0.0000
+  Tüm test 1.489: Neon emin (0) vs değil (1)           | entropi: 0.597 vs 0.952 | AUROC=0.745 | p=0.0000
+
+Model: qwen3-8b-iki
+  Ortak 100: A==B (0) vs A!=B (1)                      | p1     : 0.757 vs 0.693 | AUROC=0.613 | p=0.0500
+  Ortak 100: A==B (0) vs A!=B (1)                      | entropi: 0.664 vs 0.836 | AUROC=0.632 | p=0.0225
+  Ortak 84 (9 tema): A==B (0) vs A!=B (1)              | p1     : 0.750 vs 0.697 | AUROC=0.594 | p=0.1421
+  Ortak 84 (9 tema): A==B (0) vs A!=B (1)              | entropi: 0.672 vs 0.815 | AUROC=0.616 | p=0.0702
+  Ortak 100: ikisi emin (0) vs >=1 kararsız/Hiçbiri (1) | p1     : 0.727 vs 0.729 | AUROC=0.506 | p=0.9340
+  Ortak 100: ikisi emin (0) vs >=1 kararsız/Hiçbiri (1) | entropi: 0.732 vs 0.781 | AUROC=0.533 | p=0.6332
+  A tüm 336: A emin&9tema (0) vs A kararsız/Hiçbiri (1) | p1     : 0.743 vs 0.734 | AUROC=0.517 | p=0.6578
+  A tüm 336: A emin&9tema (0) vs A kararsız/Hiçbiri (1) | entropi: 0.708 vs 0.764 | AUROC=0.540 | p=0.3028
+  Tüm test 1.489: Neon emin (0) vs değil (1)           | p1     : 0.778 vs 0.655 | AUROC=0.690 | p=0.0000
+  Tüm test 1.489: Neon emin (0) vs değil (1)           | entropi: 0.616 vs 0.948 | AUROC=0.732 | p=0.0000
+
+--- 6. Üç Cevaplı Sistem (hedef 0.85; eşik val 1.571'de seçildi, test 1.489'a uygulandı) ---
+  bilge-9b-iki        (t1=0.550, t2=0.728): tek=%83.1 (isabet %84.4) | iki=%11.7 (isabet %87.4) | susma=%5.2 (cevap verse %37.7)
+  qwen3-8b-iki        (t1=0.618, t2=0.674): tek=%74.5 (isabet %86.0) | iki=%22.8 (isabet %84.1) | susma=%2.7 (cevap verse %22.5)
+  bilge-emb-lora-iki  (t1=0.678, t2=0.761): tek=%61.7 (isabet %84.6) | iki=%24.9 (isabet %89.8) | susma=%13.4 (cevap verse %39.5)
+  berturk-iki         (t1=0.720, t2=0.797): tek=%60.0 (isabet %86.7) | iki=%27.3 (isabet %88.7) | susma=%12.6 (cevap verse %33.5)

@@ -1,0 +1,34 @@
+SiirTema — Turkish Poetry Theme Classification and Selective Abstention
+Copyright (c) 2026 Project Contributors
+
+================================================================================
+BUILT WITH BILGE  ·  BİLGE İLE GELİŞTİRİLMİŞTİR
+================================================================================
+This project ("SiirTema") utilizes and builds upon foundation models developed
+by the TÜBİTAK BİLGEM Artificial Intelligence Institute (YZЕ):
+  - BILGEM-AI/Bilge-9B-base
+  - BILGEM-AI/Bilge-embedding-1B
+
+Built with Bilge / Bilge ile geliştirilmiştir.
+Upstream model license and terms of use:
+  https://bilge.gov.tr/license  (TÜBİTAK Bilge Community License Agreement, bilge-community-1.0)
+
+Naming Disclaimer (Part I of the TÜBİTAK Bilge Community License Agreement):
+"SiirTema" is an independent open-source research and portfolio project. It is
+NOT an official TÜBİTAK BİLGEM product or release, and is not endorsed by or
+affiliated with TÜBİTAK BİLGEM. Base Bilge model weights are not redistributed
+in this repository; users obtain base weights directly from Hugging Face after
+accepting the license at https://huggingface.co/BILGEM-AI/Bilge-9B-base.
+
+================================================================================
+OTHER UPSTREAM MODELS & DATASET METADATA
+================================================================================
+- Qwen/Qwen3-8B-Base & Qwen/Qwen3-1.7B-Base: Apache License 2.0
+- dbmdz/bert-base-turkish-cased (BERTurk): MIT License
+- BAAI/bge-m3: MIT License
+- Corpus Metadata: Derived from `aliarda/Turkish-Poems-19K` on Hugging Face.
+  In accordance with Turkish Copyright Law No. 5846 (FSEK, 70-year post-mortem
+  literary protection), ALL raw poem texts, poem titles, and verbatim quoted
+  verses have been removed from this public repository. Only anonymous poem IDs,
+  structural statistics, theme annotations, and numerical model probability
+  matrices are included for full analytical reproducibility.
